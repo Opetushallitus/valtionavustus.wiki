@@ -2,11 +2,22 @@
 
 ### [VA-40](https://jira.csc.fi/browse/VA-40) Muutospäätösprosessi
 
+#### VA-40-4 (Virkailija: Välilehden korostus käsittelemättömästä muutoshakemuksesta):
+* Avaa virkailijan käyttöliittymästä, joku käsitelty hakemus hakemus käsitelväksi
+* Totea että muutoshaku välilehteä ei ole korostettu
+* Mene hakijan käyttöliittymästä muutoshaku sivulle.
+* Klikkaa "Haen pidennystä avustuksen käyttöajalle" checkboxia
+* Aseta uusi päättymisaika
+* Kirjoita perusteluihin jotain
+* Paina "Lähetä käsiteltäväksi"
+* Avaa virkailijan käyttöliittymästä hakemus käsitelväksi
+* Totea että muutoshaku välilehti on korostettu
+
 #### VA-40-5 (s.postin validointi):
-1. Mene muutoshaku sivulle.
-2. muuta sähköpostikentän sisältö (mutta pidä s.posti validina)
-3. Totea että lähetysnäppäin on vihreä
-4. kirjoita epävalidi email
-5. Totea että kenttä on punainen ja lähetysnäppäin on epäaktiivinen
-6. muiden kenttien muuttaminen ei poista s.posti kentän punaisuutta tai tee lähetysnäppäintä aktiiviseksi
-7. s.postin korjaaminen poistaa kentän punaisuuden ja tekee lähetysnäppäimestä taas aktiivisen
+* Mene muutoshaku sivulle.
+* muuta sähköpostikentän sisältö (mutta pidä s.posti validina)
+* Totea että lähetysnäppäin on vihreä
+* kirjoita epävalidi email
+* Totea että kenttä on punainen ja lähetysnäppäin on epäaktiivinen
+* muiden kenttien muuttaminen ei poista s.posti kentän punaisuutta tai tee lähetysnäppäintä aktiiviseksi
+* s.postin korjaaminen poistaa kentän punaisuuden ja tekee lähetysnäppäimestä taas aktiivisen
