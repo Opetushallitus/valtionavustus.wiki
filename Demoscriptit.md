@@ -21,3 +21,11 @@
 * Totea että kenttä on punainen ja lähetysnäppäin on epäaktiivinen
 * muiden kenttien muuttaminen ei poista s.posti kentän punaisuutta tai tee lähetysnäppäintä aktiiviseksi
 * s.postin korjaaminen poistaa kentän punaisuuden ja tekee lähetysnäppäimestä taas aktiivisen
+
+#### VA-40-6 (Tallentaminen näyttää 5 sekuntia "Muutokset tallennettu" tekstiä):
+* Mene hakijan käyttöliittymästä muutoshaku sivulle.
+* Klikkaa "Haen pidennystä avustuksen käyttöajalle" checkboxia
+* Aseta uusi päättymisaika
+* Kirjoita perusteluihin jotain
+* Paina "Lähetä käsiteltäväksi"
+* Totea, että nappulan oikealla puolella lukee "Muutokset tallennettu" viiden sekunnin ajan
