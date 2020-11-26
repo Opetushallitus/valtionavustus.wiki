@@ -29,3 +29,4 @@
 * Kirjoita perusteluihin jotain
 * Paina "Lähetä käsiteltäväksi"
 * Totea, että nappulan oikealla puolella lukee "Muutokset tallennettu" viiden sekunnin ajan
+* Toimii myös Firefoxilla!!!
