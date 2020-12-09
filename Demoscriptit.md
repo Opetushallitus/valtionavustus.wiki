@@ -1,5 +1,11 @@
 # Demoamatta
 
+### [OPHY-294](https://jira.csc.fi/browse/OPHY-294) Täydennyspyyntö meilit ei lähde
+
+* Ongelma aiheutunut VA-40 liittyvän sähköpostien käsittelyyn tehdyn muutoksen myötä
+* Koodattiin olemassaolevalle toiminnallisuudelle testi, jotta ei toiminto ei rikkoudu samalla tavalla uudelleen
+* Lähtemättä jääneet mailit vielä ratkaisematta
+
 ### [VA-40](https://jira.csc.fi/browse/VA-40) Muutospäätösprosessi
 
 #### VA-40-4 (Virkailija: Välilehden korostus käsittelemättömästä muutoshakemuksesta):
