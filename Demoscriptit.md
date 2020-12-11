@@ -4,7 +4,22 @@
 
 * Ongelma aiheutunut VA-40 liittyvän sähköpostien käsittelyyn tehdyn muutoksen myötä
 * Koodattiin olemassaolevalle toiminnallisuudelle testi, jotta ei toiminto ei rikkoudu samalla tavalla uudelleen
-* Lähtemättä jääneet mailit vielä ratkaisematta
+
+Seuraavat hakemukset on fiksattu käsin `submitted` -tilaan, jossa täydennyspyynnön voi lähettää:
+
+- https://virkailija.valtionavustukset.oph.fi/avustushaku/301/hakemus/27858/arviointi/
+- https://virkailija.valtionavustukset.oph.fi/avustushaku/301/hakemus/27915/arviointi/
+- https://virkailija.valtionavustukset.oph.fi/avustushaku/301/hakemus/27924/arviointi/
+- https://virkailija.valtionavustukset.oph.fi/avustushaku/301/hakemus/28022/arviointi/
+- https://virkailija.valtionavustukset.oph.fi/avustushaku/301/hakemus/28060/arviointi/
+- https://virkailija.valtionavustukset.oph.fi/avustushaku/301/hakemus/28069/arviointi/
+- https://virkailija.valtionavustukset.oph.fi/avustushaku/301/hakemus/28099/arviointi/
+- https://virkailija.valtionavustukset.oph.fi/avustushaku/301/hakemus/28141/arviointi/
+- https://virkailija.valtionavustukset.oph.fi/avustushaku/301/hakemus/28161/arviointi/
+- https://virkailija.valtionavustukset.oph.fi/avustushaku/301/hakemus/28186/arviointi/
+- https://virkailija.valtionavustukset.oph.fi/avustushaku/301/hakemus/28196/arviointi/
+- https://virkailija.valtionavustukset.oph.fi/avustushaku/301/hakemus/28199/arviointi/
+
 
 ### [VA-40](https://jira.csc.fi/browse/VA-40) Muutospäätösprosessi
 
