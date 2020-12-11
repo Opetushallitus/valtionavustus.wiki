@@ -20,6 +20,12 @@ Seuraavat hakemukset on fiksattu käsin `submitted` -tilaan, jossa täydennyspyy
 - https://virkailija.valtionavustukset.oph.fi/avustushaku/301/hakemus/28196/arviointi/
 - https://virkailija.valtionavustukset.oph.fi/avustushaku/301/hakemus/28199/arviointi/
 
+Matti Rannan pyynnöstä korjattiin myös näiden tilat vaikka sähköpostit on onnistuneesti laitettu VA-järjestelmästä eteen päin:
+
+- https://virkailija.valtionavustukset.oph.fi/avustushaku/301/hakemus/28118/arviointi/
+- https://virkailija.valtionavustukset.oph.fi/avustushaku/301/hakemus/28119/arviointi/
+
+
 
 ### [VA-40](https://jira.csc.fi/browse/VA-40) Muutospäätösprosessi
 
