@@ -19,10 +19,20 @@
 * Annan oma sähköpostiosoitteesi ja paina "Luo uusi hakemus"
 * Avaa hakemus sähköpostiisi saapuvasta linkistä
 * Täytä hakemus
-  * Anna Y-tunnukseksi `2447229-9`
-  * Vaihda Hakijan virallinen sähköpostisooite kenttään oma sähköpostisi
-  * Täytä yhteyshenkilö ja puhelinnumero kenttiin omat tietosi
-  * Valitse omistajatyypiksi `Liiketaloudellisin perustein toimiva yhtiö`
+  * Hakijan tiedot -osio
+    * Anna Y-tunnukseksi `2447229-9`
+    * Vaihda Hakijan virallinen sähköpostisooite kenttään oma sähköpostisi
+    * Täytä yhteyshenkilö ja puhelinnumero kenttiin omat tietosi
+    * Valitse omistajatyypiksi `Liiketaloudellisin perustein toimiva yhtiö`
+    * Valitse maakunnaksi `Uusimaa`
+    * Täytä allekirjoitusoikeuden omaavaksi henkilöksi omat tietosi
+    * Täytä tilinumeroksi `FI95 6682 9530 0087 65` ja BIC-koodiksi `OKOYFIHH`
+    * Täytä "Opiskelijamäärä, nuorten oppimäärä" kenttään `0`
+    * Täytä "Opiskelijamäärä, aikuisten oppimäärä" kenttään `10`
+  * Hankkeen tiedot -osio
+    * Täytä "Hankkeen nimi" kenttään `Testihanke jatkoajan hakuun`
+    * Valitse "Mitä kieliryhmiä hankkeen toiminta koskee?" kohtaan Suomi ja Ruotsi
+  
 
 
 #### VA-40-4 (Virkailija: Välilehden korostus käsittelemättömästä muutoshakemuksesta):
