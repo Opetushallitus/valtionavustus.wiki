@@ -2,7 +2,7 @@
 
 ### [VA-40](https://jira.csc.fi/browse/VA-40) Muutospäätösprosessi
 
-#### work in progress: The Demoskripti
+#### Avustushaun luonti ja hakemuksen käsittely
 
 * Kopioi avustushaku 360 uuden avustushaun pohjaksi
   * Mene https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=360
@@ -40,7 +40,13 @@
     * Täytä "Hankkeen vaikutukset/vaikuttavuus" kenttään `Opetus vaikuttaa lisääntyneen`
     * Täytä "Hankkeen alkamisaika" kenttään `1.6.2021`
     * Täytä "Hankkeen päättymisaika" kenttään `31.12.2021`
+  * Talousarvio -osio
+    * Valitse "Onko kustannukset ilmoitettu arvonlisäverollisina?" kohtaan `Kyllä`
+    * Täytä "Henkilöstömenot 1" kohtaan selitteeksi `Palkat` ja summaksi `10000`
+    * Täytä "Omarahoitus" kohtaan `2000`
+  * Paina "Lähetä käsiteltäväksi" painiketta sivun yläreunassa
 
+#### work in progress: The Muutospäätösprosessi
 
 #### VA-40-4 (Virkailija: Välilehden korostus käsittelemättömästä muutoshakemuksesta):
 * Avaa virkailijan käyttöliittymästä, joku käsitelty hakemus hakemus käsitelväksi
