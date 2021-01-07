@@ -58,7 +58,7 @@
   * Siirry "Päätös" välilehdelle
   * Scrollaa sivun loppuun ja lähetä pöötks painamalla "Lähetä 1 päätöstä" ja "Vahvista lähetys"
 
-#### work in progress: The Muutospäätösprosessi
+#### The Muutospäätösprosessi
 
 * Yhteyshenkilön tietojen muutos
   * Siirry päätösmailin linkillä muutoshakemukselle
@@ -85,6 +85,7 @@
     * Päivitä sivu
     * Teksti on nyt "Päätös lähetetty hakijalle ..."
   * Hakijan näkymässä muutoshakemus näkyy hylättynä
+  * Hakija on saanut sähköpostin päätöksestä
 * Hyväksyntä
   * Tee uusi muutoshakemus tiedoilla `31.1.2022` ja `edes kuukausi lisäaikaa pliis` 
     * Huomaa, että molemmat muutoshakemukset näkyvät hakijan näkymässä
@@ -92,7 +93,7 @@
   * Klikkaa "Lisää vakioperustelu" linkkiä
   * Paina "Tee päätös ja lähetä hakijalle"
   * Hakijan näkymässä muutoshakemus näkyy sekä uusi hyväksytty päätös että edellinen hylätty
-
+  * Hakija on saanut sähköpostin päätöksestä
 
 
 #### VA-40-4 (Virkailija: Välilehden korostus käsittelemättömästä muutoshakemuksesta):
