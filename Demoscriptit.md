@@ -2,6 +2,29 @@
 
 ### [VA-40](https://jira.csc.fi/browse/VA-40) Muutospäätösprosessi
 
+#### The Demo Skrip Ti !!!
+
+* Kopioi avustushaku 360 uuden avustushaun pohjaksi
+  * Mene https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=360
+  * Klikkaa "Kopioi uuden pohjaksi" linkkiä "Haun tiedot" välilehdellä
+* Laita avustushaku julkaisukuntoon
+  * Anna avustushaulle asianumero: `40/2021`
+  * Anna haulle nimi: `VA-40 avustushaku demo`
+  * Muuta hakuajaksi `1.1.2021 0.00` - `31.12.2021 23.59`
+  * Muuta avustushaun tilaksi `Julkaistu`
+* Siirrytään hakemukselle
+  * Mene "Hakulomake" välilehdelle
+  * Avaa hakulomake uuteen välilehteen "Linkki hakuun" otsikon alta "Suomeksi" linkistä
+
+* Annan oma sähköpostiosoitteesi ja paina "Luo uusi hakemus"
+* Avaa hakemus sähköpostiisi saapuvasta linkistä
+* Täytä hakemus
+  * Anna Y-tunnukseksi `2447229-9`
+  * Vaihda Hakijan virallinen sähköpostisooite kenttään oma sähköpostisi
+  * Täytä yhteyshenkilö ja puhelinnumero kenttiin omat tietosi
+  * Valitse omistajatyypiksi `Liiketaloudellisin perustein toimiva yhtiö`
+
+
 #### VA-40-4 (Virkailija: Välilehden korostus käsittelemättömästä muutoshakemuksesta):
 * Avaa virkailijan käyttöliittymästä, joku käsitelty hakemus hakemus käsitelväksi
 * Totea että muutoshaku välilehteä ei ole korostettu
