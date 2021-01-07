@@ -60,7 +60,12 @@
 
 #### work in progress: The Muutospäätösprosessi
 
-* wip: Yhteyshenkilön tietojen muutos
+* Yhteyshenkilön tietojen muutos
+  * Siirry päätösmailin linkillä muutoshakemukselle
+  * Muuta yhteyshenkilön tietoja (pidä sähköposti validina esim. etunimi.sukunimi+foobar@reaktor.com)
+  * Paina sivun ylälaidasta "Tallenna muutokset"
+  * Päivitä sivu ja huomaa, että puhelinnumero on päivittynyt
+  * Hakemusten arviointi sivulla näkyy myös päivitetyt tiedot
 * wip: Jatkoajan hakeminen
 * wip: Hyväksyntä
 * wip: Hylkäys
