@@ -2,7 +2,7 @@
 
 ### [VA-40](https://jira.csc.fi/browse/VA-40) Muutospäätösprosessi
 
-#### The Demo Skrip Ti !!!
+#### work in progress: The Demoskripti
 
 * Kopioi avustushaku 360 uuden avustushaun pohjaksi
   * Mene https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=360
