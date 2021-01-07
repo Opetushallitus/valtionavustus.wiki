@@ -32,7 +32,14 @@
   * Hankkeen tiedot -osio
     * Täytä "Hankkeen nimi" kenttään `Testihanke jatkoajan hakuun`
     * Valitse "Mitä kieliryhmiä hankkeen toiminta koskee?" kohtaan Suomi ja Ruotsi
-  
+  * Hankesuunnitelma -osio
+    * Valitse "Valitse avustuskohteet, joihin toiminta kohdistuu" kohdassa `Opetuksen lisääminen`
+    * Täytä "Tavoite" kenttään `Tavoitteena on lisätä opetusta`
+    * Täytä "Toiminta" kenttään `Toiminta on opetuksen lisäämistä`
+    * Täytä "Budjetti" kenttään `Kyllähän budjettia voisi olla enemmän`
+    * Täytä "Hankkeen vaikutukset/vaikuttavuus" kenttään `Opetus vaikuttaa lisääntyneen`
+    * Täytä "Hankkeen alkamisaika" kenttään `1.6.2021`
+    * Täytä "Hankkeen päättymisaika" kenttään `31.12.2021`
 
 
 #### VA-40-4 (Virkailija: Välilehden korostus käsittelemättömästä muutoshakemuksesta):
