@@ -45,8 +45,25 @@
     * Täytä "Henkilöstömenot 1" kohtaan selitteeksi `Palkat` ja summaksi `10000`
     * Täytä "Omarahoitus" kohtaan `2000`
   * Paina "Lähetä käsiteltäväksi" painiketta sivun yläreunassa
+* Palaa virkailijan näkymään
+  * Muuta avustushaun päättymisaika menneisyyteen: `3.1.2021 klo 0.00`
+* Siirry "Hakemusten arviointi" -osioon sivun ylälaidasta
+  * Valitse hakemukselle valmistelijaksi `_ valtionavustus`
+  * Avaa hakemus arviointinäkymässä
+  * Valitse "Hakemuksen tila" kohtaan `Hyväksytty`
+  * Täytä "Perustelut hakijalle suomeksi" kenttään `Hyvältä kuulostaa`
+  * Täytä "Menot yhteensä" kenttään `10000`
+* Palaa "Hakujen hallinta" -osioon sivun ylälaidasta
+  * Aseta avustushaku tilaan `Ratkaistu`
+  * Siirry "Päätös" välilehdelle
+  * Scrollaa sivun loppuun ja lähetä pöötks painamalla "Lähetä 1 päätöstä" ja "Vahvista lähetys"
 
 #### work in progress: The Muutospäätösprosessi
+
+* wip: Yhteyshenkilön tietojen muutos
+* wip: Jatkoajan hakeminen
+* wip: Hyväksyntä
+* wip: Hylkäys
 
 #### VA-40-4 (Virkailija: Välilehden korostus käsittelemättömästä muutoshakemuksesta):
 * Avaa virkailijan käyttöliittymästä, joku käsitelty hakemus hakemus käsitelväksi
