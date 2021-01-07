@@ -30,3 +30,14 @@
 * Paina "Lähetä käsiteltäväksi"
 * Totea, että nappulan oikealla puolella lukee "Muutokset tallennettu" viiden sekunnin ajan
 * Toimii myös Firefoxilla!!!
+
+
+#### VA-40-789 Vakioperustelut
+
+* Mene https://testi.virkailija.valtionavustukset.oph.fi/avustushaku/367/hakemus/1195/muutoshakemukset/
+* Valitse valinta "Hyväksytään" ja sen jälkeen paina "Lisää vakioperustelu" linkkiä
+  * Tekstikenttään täydentyy hyväksymisen vakioperustelu
+* Valitse valinta "Hylätään" ja sen jälkeen paina "Lisää vakioperustelu" linkkiä
+  * Tekstikenttään täydentyy hylkäämisen vakioperustelu
+* Valitse valinta "Hyväksytään muutettuna" ja sen jälkeen paina "Lisää vakioperustelu" linkkiä
+  * Tekstikenttään sama vakioperustelu kuin ilman muutoksia hyväksynnälle
