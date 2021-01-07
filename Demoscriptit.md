@@ -66,9 +66,34 @@
   * Paina sivun ylälaidasta "Tallenna muutokset"
   * Päivitä sivu ja huomaa, että puhelinnumero on päivittynyt
   * Hakemusten arviointi sivulla näkyy myös päivitetyt tiedot
-* wip: Jatkoajan hakeminen
-* wip: Hyväksyntä
-* wip: Hylkäys
+* Jatkoajan hakeminen
+  * Valitse "Haen pidennystä avustuksen käyttöajalle"
+  * Täytä "Uusi päättymisäaika" kenttään `31.05.2022`
+  * Täytä "Perustelut" kenttään `Huonolta näyttää kyllä tämä meidän tahti`
+  * Paina sivun ylälaidasta "Lähetä käsiteltäväksi"
+  * Huomaa lähetetty muutoshakemus sivulla "MUUTOSHAKEMUS pp.kk.vvvv - ODOTTAA KÄSITTELYÄ"
+  * Siirry virkailijan hakemusten arviointi näkymään
+    * Huomaa yksi (1) uusi muutoshakemus hakemuksella sekä listassa että välilehdellä
+* Hylkääminen
+  * Avaa muutoshakemus virkailijan näkymässä
+  * Valitse vaihtoehto `Hylätään`
+  * Klikkaa "Lisää vakioperustelu" linkkiä
+  * Esikatsele päätösdokumentti painamalla "Esikatsele päätösdokumentti"
+  * Sulje esikatselu
+  * Paina "Tee päätös ja lähetä hakijalle"
+  * Huomaa teksti "Päätöstä ei ole vielä lähetetty hakijalle"
+    * Päivitä sivu
+    * Teksti on nyt "Päätös lähetetty hakijalle ..."
+  * Hakijan näkymässä muutoshakemus näkyy hylättynä
+* Hyväksyntä
+  * Tee uusi muutoshakemus tiedoilla `31.1.2022` ja `edes kuukausi lisäaikaa pliis` 
+    * Huomaa, että molemmat muutoshakemukset näkyvät hakijan näkymässä
+  * Valitse vaihtoehto `Hyväksytään`
+  * Klikkaa "Lisää vakioperustelu" linkkiä
+  * Paina "Tee päätös ja lähetä hakijalle"
+  * Hakijan näkymässä muutoshakemus näkyy sekä uusi hyväksytty päätös että edellinen hylätty
+
+
 
 #### VA-40-4 (Virkailija: Välilehden korostus käsittelemättömästä muutoshakemuksesta):
 * Avaa virkailijan käyttöliittymästä, joku käsitelty hakemus hakemus käsitelväksi
