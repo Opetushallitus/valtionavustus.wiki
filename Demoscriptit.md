@@ -94,7 +94,23 @@
   * Paina "Tee päätös ja lähetä hakijalle"
   * Hakijan näkymässä muutoshakemus näkyy sekä uusi hyväksytty päätös että edellinen hylätty
   * Hakija on saanut sähköpostin päätöksestä
-
+* Hyväksyntä muutoksin (VA-40-11)
+    * Tee uusi muutoshakemus tiedoilla `31.1.2022` ja `edes kuukausi lisäaikaa pliis` 
+    * Valitse vaihtoehto `Hyväksytään muutettuna`
+    * Klikkaa "Lisää vakioperustelu" linkkiä
+    * Klikkaa datepickeriä ja valitse päättymispäiväksi jokin päivä tulevaisuudesta
+    * Klikkaa "esikatsele päätösdokumentti"
+       * Totea, että kohdassa "hyväksytty muutos" on syöttämäsi päättymispäivä 
+       * Totea, että kohdassa "päätös" lukee "Opetushallitus hyväksyy hakemuksen alla olevin muutoksin."
+       * Klikkaa "sulje" oikeasta ylälaidasta
+    * Klikkaa "Tee päätös ja lähetä hakijalle"
+        * Totea, että sivun oikeassa ylälaidassa lukee "Hyväksytty muutettuna"
+    * Klikkaa auki päätösdokumentin linkki
+        * Totea, että sivulla lukee "Opetushallitus hyväksyy hakemuksen alla olevin muutoksin." sekä valitsemasi päättymispäivä.
+    * Totea, että päätöksestä tuli hakijalle sähköposti
+    * Klikkaa auki sähköpostin muutoshakemuksen linkki
+        * Totea, että aiemman muutoshakemuksen status on "hyväksytty muutettuna"
+        * Totea, että kohdassa "hyväksytty muutos" lukee syöttämäsi päättymispäivä 
 
 #### VA-40-4 (Virkailija: Välilehden korostus käsittelemättömästä muutoshakemuksesta):
 * Avaa virkailijan käyttöliittymästä, joku käsitelty hakemus hakemus käsitelväksi
