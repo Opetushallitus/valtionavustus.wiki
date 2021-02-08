@@ -156,4 +156,9 @@
 #### VA-40-24: Lähetä päätössähköposti uudelleen ei huomio muutoshakemusta
 
 * Tsekkaa testi: https://github.com/Opetushallitus/valtionavustus/blob/1f860b805543396b48ac14c93624b662c97cc1d9/test/va-spec.test.ts#L628-L667
-* Jos muutoshakemussivulla vaihdettu yhteyshenkilön osoite, sitä käytetään hakemuksen yhteyshenkilön sähköpostin (`primary-email`) sijaan
+  * tldr: jos muutoshakemussivulla vaihdettu yhteyshenkilön osoite, sitä käytetään hakemuksen yhteyshenkilön sähköpostin (`primary-email`) sijaan
+* Aja testit ja valitse joku muutoshakukelpoinen testeissä generoitu hakemusmuutoshakemuskäliin
+* Vaihda yhteyshenkilön osoite muutoshakemuskälissä
+* Käy lähettämässä päätökset uudelleen Hakujen Hallinta -> Päätös välilehdeltä
+* Maili tulee muutoshakemuskälin mukaiseen osoitteeseen alkuperäisen hakulomakkeen yhteyshenkilön sijaan
+  * Huomaa että myös tämä menee myös "Hakijan virallinen sähköpostiosoite" kentässä olevaan mailiin
