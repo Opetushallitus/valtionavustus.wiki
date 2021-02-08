@@ -151,3 +151,9 @@
   * Tekstikenttään täydentyy hylkäämisen vakioperustelu
 * Valitse valinta "Hyväksytään muutettuna" ja sen jälkeen paina "Lisää vakioperustelu" linkkiä
   * Tekstikenttään sama vakioperustelu kuin ilman muutoksia hyväksynnälle
+
+
+#### VA-40-24: Lähetä päätössähköposti uudelleen ei huomio muutoshakemusta
+
+* Tsekkaa testi: https://github.com/Opetushallitus/valtionavustus/blob/1f860b805543396b48ac14c93624b662c97cc1d9/test/va-spec.test.ts#L628-L667
+* Jos muutoshakemussivulla vaihdettu yhteyshenkilön osoite, sitä käytetään hakemuksen yhteyshenkilön sähköpostin (`primary-email`) sijaan
