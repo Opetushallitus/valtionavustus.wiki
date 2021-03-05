@@ -11,7 +11,10 @@
   * Anna avustushaulle asianumero: `40/2021`
   * Anna haulle nimi: `VA-40 avustushaku demo`
   * Muuta hakuajaksi `1.1.2021 0.00` - `31.12.2021 23.59`
-  * Muuta avustushaun tilaksi `Julkaistu`
+  * VA-40-17: Mene päätös-välilehdelle
+    * Aseta hankkeen alkamispäiväksi 01.01.1969
+    * Aseta hankkeen päättymispäiväksi 01.01.4200
+* Muuta avustushaun tilaksi `Julkaistu`
 * Siirrytään hakemukselle
   * Mene "Hakulomake" välilehdelle
   * Avaa hakulomake uuteen välilehteen "Linkki hakuun" otsikon alta "Suomeksi" linkistä
@@ -68,6 +71,7 @@
   * Hakemusten arviointi sivulla näkyy myös päivitetyt tiedot
 * Jatkoajan hakeminen
   * Valitse "Haen pidennystä avustuksen käyttöajalle"
+     * VA-40-17: Huomioi, että Voimassaoleva päättymisaika" - kentässä lukee 01.01.4200
   * Täytä "Uusi päättymisäaika" kenttään `31.05.2022`
   * Täytä "Perustelut" kenttään `Huonolta näyttää kyllä tämä meidän tahti`
   * Paina sivun ylälaidasta "Lähetä käsiteltäväksi"
@@ -76,6 +80,7 @@
     * Huomaa yksi (1) uusi muutoshakemus hakemuksella sekä listassa että välilehdellä
 * Hylkääminen
   * Avaa muutoshakemus virkailijan näkymässä
+     * VA-40-17: Huomioi, että "Voimassaoleva päättymisaika" - kentässä lukee "01.01.4200"
   * Valitse vaihtoehto `Hylätään`
   * Klikkaa "Lisää vakioperustelu" linkkiä
   * Esikatsele päätösdokumentti painamalla "Esikatsele päätösdokumentti"
@@ -87,12 +92,16 @@
   * Hakijan näkymässä muutoshakemus näkyy hylättynä
   * Hakija on saanut sähköpostin päätöksestä
 * Hyväksyntä
-  * Tee uusi muutoshakemus tiedoilla `31.1.2022` ja `edes kuukausi lisäaikaa pliis` 
+  * Tee uusi muutoshakemus tiedoilla `31.01.2022` ja `edes kuukausi lisäaikaa pliis` 
     * Huomaa, että molemmat muutoshakemukset näkyvät hakijan näkymässä
   * Valitse vaihtoehto `Hyväksytään`
   * Klikkaa "Lisää vakioperustelu" linkkiä
+  * VA-40-17: Klikkaa "esikatsele päätösdokumentti-linkkiä"
+     * Huomioi, että kentässä "vanha päättymisaika" lukee "01.01.4200"
+     * Sulje esikatselu
   * Paina "Tee päätös ja lähetä hakijalle"
   * Hakijan näkymässä muutoshakemus näkyy sekä uusi hyväksytty päätös että edellinen hylätty
+  * VA-40-17: Hakijan näkymässä näkyy "Vanha päättymisaika" kentässä "01.01.4200"
   * Hakija on saanut sähköpostin päätöksestä
 * Hyväksyntä muutoksin (VA-40-11)
     * Tee uusi muutoshakemus tiedoilla `31.1.2022` ja `edes kuukausi lisäaikaa pliis` 
