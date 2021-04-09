@@ -1,1 +1,16 @@
-nuthing but us chickens here!
+# VA-41 Muutospäätösprosessi: budjettimuutoksen haku
+
+## Budjettimuutoksia tukevan haun luominen
+
+TODO
+
+## Hakulomakkeen täyttäminen ja hakemuksen hyväksyminen
+
+TODO
+
+## Budjettimuutoksen hakeminen
+
+1. Avaa päätössähköposti (VA-41-2) ja huomaa, että sähköpostissa kerrotaan mahdollisuudesta hakea muutosta hankkeen talouden käyttösuunnitelmaan
+2. Avaa sähköpostissa oleva linkki muutoshakemukseen
+3. Valitse "Haen muutosta hankkeen talouden käyttösuunnitelmaan"
+4. Huomaa, että taulukossa näkyvät voimassaolevan talousarvion menorivit (VA-41-4) 
