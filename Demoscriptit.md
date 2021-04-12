@@ -32,10 +32,16 @@ TODO
       * Syötä henkilöstömenoihin "palkat" sekä 10 (€)
       * Syötä omarahoitus 2 (€)
       * Klikkaa oikeasta yläkulmasta "lähetä käsiteltäväksi"
-
-
-
-
+   * Mene sivulle https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=385
+   * Vaihda hakuajan päättymispäiväksi 1.1.1969
+   * Mene sivulle https://testi.virkailija.valtionavustukset.oph.fi/avustushaku/385/
+   * Klikkaa naaman kuvaa hankkeessa "budunvaihtohanke"
+   * Valitse listasta valmistelijaksi _valtionavustus ja sulje modal ikonista X
+   * Valitse Hakemuksen tilaksi "Hyväksytty"
+   * Mene sivulle https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=385
+   * Aseta tilaksi "ratkaistu"
+   * Klikkaa päätös-välilehteä
+   * Klikkaa sivun alalaidasta "Lähetä 1 päätöstä" ja vahvista lähetys
 
 
 
