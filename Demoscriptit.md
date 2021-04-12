@@ -51,6 +51,6 @@ TODO
 2. Avaa sähköpostissa oleva linkki muutoshakemukseen
 3. Valitse "Haen muutosta hankkeen talouden käyttösuunnitelmaan"
 4. Huomaa, että taulukossa näkyvät voimassaolevan talousarvion menorivit (VA-41-4)
-4. Huomaa, että täytettäviin kenttiin on esitäytetty olemassa olevat menoluokat (VA-41-5)
-5. Muokkaa arvoja yms (VA-41-?)
-5. Huomaa, että perustelukenttä on pakollinen eikä budjettimuutospyyntöä voi lähettää ilman perusteluja. Täytä perustelulaatikkoon perustelut. (VA-41-3)
+5. Huomaa, että täytettäviin kenttiin on esitäytetty olemassa olevat menoluokat (VA-41-5)
+6. Muuta menoluokan arvoa. Huomaa, että summa vaihtuu ja virheviesti näkyy kun summa ei enää täsmää alkuperäistä. (VA-41-7)
+7. Huomaa, että perustelukenttä on pakollinen eikä budjettimuutospyyntöä voi lähettää ilman perusteluja. Täytä perustelulaatikkoon perustelut. (VA-41-3)
