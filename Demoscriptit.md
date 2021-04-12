@@ -1,12 +1,43 @@
 # VA-41 Muutospäätösprosessi: budjettimuutoksen haku
 
+
 ## Budjettimuutoksia tukevan haun luominen
 
 TODO
 
 ## Hakulomakkeen täyttäminen ja hakemuksen hyväksyminen
 
-TODO
+   * Mene sivulle: https://testi.virkailija.valtionavustukset.oph.fi/admin/form-editor/?avustushaku=385
+   * Klikkaa "Linkki hakuun suomeksi" (https://testi.valtionavustukset.oph.fi/avustushaku/385/?lang=fi)
+   * Syötä sähköpostiosoitteesi
+   * Lue sähköpostisi ja klikkaa "Pääset täyttämään ja muokkaamaan avustushakemusta tästä linkistä"
+   * Syötä:
+      * y-tunnus 2050864-5 ja klikkaa "Hae"
+      * _Yhteyshenkilö_-kohtaan oma nimesi
+      * _Puhelinumero_-kohtaan 1234567890
+      * Klikkaa _Omistajatyyppi_-kohdasta _Kunta/Kuntayhtymä_
+      * Valitse maakunnaksi Ahvenanmaa
+      * Syötä kohtaan Allekirjoitusoikeuden omaava henkilö "minä" ja sähköpostiksi oma mailiosoitteesi
+      * Syötä tilinumeroksi "FI49 5000 9420 0287 30" ja BIC-koodiksi NDEAFIHH
+      * Syötä nuorten ja aikuisten oppimääräksi 10
+      * Syötä hankkeen nimeksi "Budunvaihtohanke"
+      * Syötä kieliryhmäksi "Suomi"
+      * Syötä avustuskohteeksi "Opetuksen lisääminen"
+      * Syötä tavoitteeksi "Budun vaihtaminen"
+      * Syötä toiminnaksi "diibadaaba"
+      * Syötä budjetiksi "iso"
+      * Syötä Hankkeen vaikutukset kohtaan "mitätön"
+      * Syötä hankkeen alkamis- ja päättymispäiväksi "1.1.1969"
+      * Klikkaa ALV-kohtaan "kyllä"
+      * Syötä henkilöstömenoihin "palkat" sekä 10 (€)
+      * Syötä omarahoitus 2 (€)
+      * Klikkaa oikeasta yläkulmasta "lähetä käsiteltäväksi"
+
+
+
+
+
+
 
 ## Budjettimuutoksen hakeminen
 
