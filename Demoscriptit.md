@@ -65,3 +65,9 @@ TODO
    * Klikkaa oikeasta yläkulmasta "lähetä käsiteltäväksi"
    * Totea, että jatkoajan hakeminen ja budjettimuutoksen hakeminen on näkyvillä ylimmässä (viimeisimmässä) muutoshakemuksessa (VA-41-13 & VA-41-14).
    * Totea, ettei muutoshakemusta ole enää mahdollista tehdä (VA-41-14)
+
+## Budjettimuutoksen hyväksyminen
+1. Mene sivulle https://testi.virkailija.valtionavustukset.oph.fi/avustushaku/385/
+1. Klikkaa auki "Budunvaihtohanke"
+1. Klikkaa oikeasta yläkulmasta välilehteä "muutoshakemukset"
+1. Totea, että muutoshakemus on hyväksytty, eikä "henkilöstömenot" - kenttä (10€) ole yliviivattu, vaikka budjetti muuttui (VA-41-21)
