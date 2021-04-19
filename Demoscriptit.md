@@ -49,8 +49,17 @@ TODO
 
 1. Avaa päätössähköposti (VA-41-2) ja huomaa, että sähköpostissa kerrotaan mahdollisuudesta hakea muutosta hankkeen talouden käyttösuunnitelmaan
 2. Avaa sähköpostissa oleva linkki muutoshakemukseen
+3. Valitse "Haen pidennystä avustuksen käyttöajalle" (VA-41-13)
+   * Syötä "uusi päättymisaika" - kenttään "13.04.2030"
+   * Syötä "perustelut" - kenttään "kesälomat tulossa"
 3. Valitse "Haen muutosta hankkeen talouden käyttösuunnitelmaan"
 4. Huomaa, että taulukossa näkyvät voimassaolevan talousarvion menorivit (VA-41-4)
 5. Huomaa, että täytettäviin kenttiin on esitäytetty olemassa olevat menoluokat (VA-41-5)
 6. Huomaa, että perustelukenttä on pakollinen eikä budjettimuutospyyntöä voi lähettää ilman perusteluja. Täytä perustelulaatikkoon perustelut. (VA-41-3)
 7. Muuta menoluokan arvoa. Huomaa, että summa vaihtuu, virheviesti näkyy ja lähetysnappi ei toimi, kun summa ei enää täsmää alkuperäistä. (VA-41-7)
+8. Vaihda menoluokituksia:
+   * Syötä kenttään "Henkilöstömenot" 8 (€)
+   * Syötä kenttään "Muut menot" 2 (€)
+   * Syötä kenttään "perustelut": "Osa palkoista käytetäänkin tuplajuuston ostamiseen"
+   * Klikkaa oikeasta yläkulmasta "lähetä käsiteltäväksi"
+   * Totea, että jatkoajan hakeminen ja budjettimuutoksen hakeminen on näkyvillä ylimmässä (viimeisimmässä) muutoshakemuksessa.
