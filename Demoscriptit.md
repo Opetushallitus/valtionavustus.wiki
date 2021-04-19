@@ -60,6 +60,8 @@ TODO
 8. Vaihda menoluokituksia:
    * Syötä kenttään "Henkilöstömenot" 8 (€)
    * Syötä kenttään "Muut menot" 2 (€)
+   * Syötä muihin menoluokkiin 0 (€)
    * Syötä kenttään "perustelut": "Osa palkoista käytetäänkin tuplajuuston ostamiseen"
    * Klikkaa oikeasta yläkulmasta "lähetä käsiteltäväksi"
-   * Totea, että jatkoajan hakeminen ja budjettimuutoksen hakeminen on näkyvillä ylimmässä (viimeisimmässä) muutoshakemuksessa.
+   * Totea, että jatkoajan hakeminen ja budjettimuutoksen hakeminen on näkyvillä ylimmässä (viimeisimmässä) muutoshakemuksessa (VA-41-13 & VA-41-14).
+   * Totea, ettei muutoshakemusta ole enää mahdollista tehdä (VA-41-14)
