@@ -1,5 +1,5 @@
 # OPHY-321
-  * cas-client kirjasto päivitetty uusimpaan, tukee CSRF tokenia out-of-the-box
+  * OPHY-321 cas-client kirjasto päivitetty uusimpaan, tukee CSRF tokenia out-of-the-box
 
 # VA-41 Muutospäätösprosessi: budjettimuutoksen haku
 
