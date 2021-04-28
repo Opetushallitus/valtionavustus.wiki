@@ -1,6 +1,6 @@
 # OPHY-321
   * OPHY-321 cas-client kirjasto päivitetty uusimpaan, tukee CSRF tokenia out-of-the-box
-  * Organisaatipalveluun tehdään vain tietoja lukevia kutsuja joten muutoksia ei tarvittu
+  * Organisaatipalveluun ja Koodistopalveluun tehdään vain tietoja lukevia kutsuja joten muutoksia ei tarvittu
 
 # VA-41 Muutospäätösprosessi: budjettimuutoksen haku
 
