@@ -38,12 +38,13 @@ TODO
    * Klikkaa naaman kuvaa hankkeessa "budunvaihtohanke"
    * Valitse listasta valmistelijaksi _valtionavustus ja sulje modal ikonista X
    * Valitse Hakemuksen tilaksi "Hyväksytty"
+   * Klikkaa alempaa eritelty budjetti ja täytä menoluokat kommentteineen uusilla arvoilla
    * Mene sivulle https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=385
    * Aseta tilaksi "ratkaistu"
    * Klikkaa päätös-välilehteä
    * Klikkaa sivun alalaidasta "Lähetä 1 päätöstä" ja vahvista lähetys
-
-
+   * Mene sivulle https://testi.virkailija.valtionavustukset.oph.fi/avustushaku/385/ ja klikkaa hakemus auki
+   * Mene Seuranta-välilehdelle ja näytä, että myönnetty ja OPH:n hyväksymä budjetti ovat samat tässä vaiheessa
 
 ## Budjettimuutoksen hakeminen
 
@@ -69,5 +70,8 @@ TODO
 ## Budjettimuutoksen hyväksyminen
 1. Mene sivulle https://testi.virkailija.valtionavustukset.oph.fi/avustushaku/385/
 1. Klikkaa auki "Budunvaihtohanke"
+1. Klikkaa Muutoshakemukset-välilehdelle
+1. Klikkaa perustelu ja lähetä hyväksyntä
+1. Klikkaa "Seuranta"-välilehdelle ja näytä, että OPH:n hyväksymä
 1. Klikkaa oikeasta yläkulmasta välilehteä "muutoshakemukset"
 1. Totea, että muutoshakemus on hyväksytty, eikä "henkilöstömenot" - kenttä (10€) ole yliviivattu, vaikka budjetti muuttui (VA-41-21)
