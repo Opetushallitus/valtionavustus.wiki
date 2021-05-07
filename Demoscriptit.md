@@ -1,5 +1,8 @@
-# VA-41 Muutospäätösprosessi: budjettimuutoksen haku
+# VA-106 Ei linkkiä muutoshakuun vanhoille avustushauille
 
+* Avustushaulla on nyt tietokantatasolla tieto onko se uuden muutospäätösprosessin piirissä
+
+# VA-41 Muutospäätösprosessi: budjettimuutoksen haku
 
 ## Budjettimuutoksia tukevan haun luominen
 
