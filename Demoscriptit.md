@@ -7,6 +7,8 @@
       * Totea, että otsikot ovat ruotsiksi
    * (VA-99-2) Mene sivulle: https://testi.valtionavustukset.oph.fi/muutoshakemus?lang=sv&user-key=001005c6f61c161cfda2fdc7bdb7369cff4045270dc31177f7cc956bdf0c6c2d&avustushaku-id=392
       * Totea, että tekstit ovat (pääosin, osa vielä kääntämättä: VA-99-3, VA-99-6) ruotsiksi.
+      * Klikkaa auki "Jag ansöker om förlängd användningstid för statsunderstödet" ja totea, että tekstit ruotsiksi (pl. kuukauden nimet: VA-99-4)
+      * Klikkaa auki "Jag ansöker om ändringar i projektets budget" ja totea, että tekstit ovat ruotsiksi (pl. puuttuvat menoluokat: VA-99-6)
 
 # VA-41 Muutospäätösprosessi: budjettimuutoksen haku
 
