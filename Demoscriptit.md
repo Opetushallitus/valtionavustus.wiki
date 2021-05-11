@@ -2,6 +2,12 @@
 
 * Avustushaulla on nyt tietokantatasolla tieto onko se uuden muutospäätösprosessin piirissä
 
+# VA-99: Ruotsinkieliset käännökset muutoshakemuslomakkeelle
+   * (VA-99-2) Mene sivulle: https://testi.valtionavustukset.oph.fi/muutoshakemus/paatos?user-key=436784b92d9c788cbf01fb5bae80795812dea7ecd8b3bb2f6f0afec891920c4f&lang=sv
+      * Totea, että otsikot ovat ruotsiksi
+   * (VA-99-2) Mene sivulle: https://testi.valtionavustukset.oph.fi/muutoshakemus?lang=sv&user-key=001005c6f61c161cfda2fdc7bdb7369cff4045270dc31177f7cc956bdf0c6c2d&avustushaku-id=392
+      * Totea, että tekstit ovat (pääosin, osa vielä kääntämättä: VA-99-3, VA-99-6) ruotsiksi.
+
 # VA-41 Muutospäätösprosessi: budjettimuutoksen haku
 
 ## Budjettimuutoksia tukevan haun luominen
