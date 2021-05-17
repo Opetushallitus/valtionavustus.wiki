@@ -1,7 +1,3 @@
-# VA-106 Ei linkkiä muutoshakuun vanhoille avustushauille
-
-* Avustushaulla on nyt tietokantatasolla tieto onko se uuden muutospäätösprosessin piirissä
-
 # VA-99: Ruotsinkieliset käännökset muutoshakemuslomakkeelle
    * (VA-99-2) Mene sivulle: https://testi.valtionavustukset.oph.fi/muutoshakemus/paatos?user-key=436784b92d9c788cbf01fb5bae80795812dea7ecd8b3bb2f6f0afec891920c4f&lang=sv
       * Totea, että otsikot ovat ruotsiksi
