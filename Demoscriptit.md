@@ -59,15 +59,19 @@
 
 ### Muutospäätöksen maili
 
- * Klikkaa sähköpostista linkkiä kohdasta: 
-
-   * 
-   * Lue mailit
-      * Totea, että samma på svenska
-   * Tee muutoshakemus
-   * Tee muutoshakemukseen päätös
-   * Lue mailit
-      * Totea, että samma på svenska
+ * Klikkaa sähköpostista linkkiä kohdasta: "Ni kan göra en ändringsansökan samt byta ut kontaktpersonen och göra ändringar i hens kontaktuppgifter under hela projektperiodens gång via följande länk" (muutoshakemus)
+ * Klikkaa "Jag ansöker om förlängd användningstid för statsunderstödet"
+ * Vaihda "NY SISTA ANVÄNDNINGSDAG" tulevaisuuteen
+ * Syötä "Motivering": Jag ska ta bussen till Slussen
+ * Klikkaa oikeasta yläkulmasta "Sänd för behandling"
+ * Palaa sivulle: https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/
+ * Klikaa "hakemusten arviointi"
+ * Klikkaa "Säljande i Ankdammen"
+ * Klikaa muutoshakemukset
+ * Syötä perustelut: "ja ja mycket bra."
+ * Klikkaa "tee päätös ja lähetä hakijalle" 
+ * Lue mailit
+ * Totea, että sähköposti on ruotsiksi
 
 
    * (VA-99-2) Mene sivulle: https://testi.valtionavustukset.oph.fi/muutoshakemus/paatos?user-key=436784b92d9c788cbf01fb5bae80795812dea7ecd8b3bb2f6f0afec891920c4f&lang=sv
