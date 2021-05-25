@@ -2,7 +2,7 @@
 ## VA-99-7: mailien käännökset
 
 ###  Luo valtionavustustus:
- * Mene sivulle: https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=395
+ * Mene sivulle: https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=385
  * Clikkaa "kopioi uuden pohjaksi" ja syötä tiedot:
  * Asianumero: "340/2015"
  * Haun nimi: "käännetyt saateviestit" / "översatta omslagsmeddelanden"
