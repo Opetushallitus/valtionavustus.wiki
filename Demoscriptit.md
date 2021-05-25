@@ -18,24 +18,26 @@
  * "Kontaktperson": "jag"
  * "Kontaktpersonens telefonnummer med riktnummer": "09-123456789"
  * "Landskapt": Åland
- * "Postadress": "Tiekatu 1"
- * "Postnummer": "00100"
- * "Postanstalt": "Helsingforssen"
- * Klikkaa "Universitet"
+ * "Person med namnteckningsrätt": jag
+ * "E-post": [sun sähköpostiosoite]
  * "Kontonummer i IBAN-format": "FI49 5000 9420 0287 30"
  * "Bankens BIC/SWIFT-kod": "NDEAFIHH"
- * "Läroanstaltens namn": "Ylismäen ala-asteen yläkoulu"
- * "Läroanstaltens adress": "Ylismäen alamäkitie 1"
- * "Läroanstaltens undervisningsspråk" -> "Finska"
- * "Året då kommunen för första gången godkände läroanstaltens läroplan för grundläggande konstundervisning": 1700
- * "Året då kommunen godkände den läroplan för grundläggande konstundervisning som nu är i bruk": 1700
- * "Det kommunala organ som godkände läroplanen": Kunnanvaltuusto
- * "Verksamhetens mål": skapa vågor
- * "Beskrivning av verksamheten": Vi är handlingsmän
- * "Utvärdering av verksamheten och ekonomin": Mycket bra
- * "Person med befogenhet att underteckna ansökan": Pekka Töpöhäntä 
- * "E-post": pekka@example.com
+ * "Antal studerande, lärokursen för unga": 1
+ * "Antal studerande, lärokursen för vuxna": 1
+ * "Projektets namn": Säljande i Ankdammen
+ * "Vilka språkgrupper gäller projektets verksamhet?": Svenska
+ * "Välj ansökningsområden som verksamheten fokuserar på." : valitse ylempi napeista
+ * "Mål": Må-må-må-må-må-må-må-må-må-måmååååååååååååååååååååål
+ * "Verksamhet": Nej
+ * "Budget": Ja
+ * "Projektets inverkan/effekt.": Mycket effeckten
+ * "Projektet inleds": 1
+ * "Projektet avslutas": 1
+ * "Har kostnaderna anmälts inklusive mervärdesskatt?": Ja
+ * "Personalkostnader": Hufvudstadsbladet -> 100
+ * Egen finansiering: 20
  * Klikkaa ylälaidasta lähetä, eli "Sänd för behandling"
+
 
 ### Tee päätös
  * Mene https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/
