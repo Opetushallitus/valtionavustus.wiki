@@ -36,8 +36,29 @@
  * "E-post": pekka@example.com
  * Klikkaa ylälaidasta lähetä, eli "Sänd för behandling"
 
-   * Luo hakemus ruotsiksi
-   * Tee päätös
+### Tee päätös
+ * Mene https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/
+ * Syötä avustushaku-kenttään "käännetyt saateviestit" ja klikkaa hakua
+ * Syötä "Hakuaika"-kentän päättymispäivä menneisyyteen
+ * Klikkaa "hakemusten arviointi"
+ * Klikkaa ihmisen hahmoa kohdasta "akaan kaupunki"
+ * Aseta valmistelijaksi "valtionavustus"
+ * Klikkaa "akaan kaupunki"
+ * Klikkaa "hyväksytty"
+ * Klikkaa "hakujen hallinta"
+ * Klikkaa tila: "ratkaistu"
+ * Klikkaa "päätös"-välilehteä
+ * Klikkaa sivun alalaidasta "lähetä 1 päätöstä" ja vahvista lähetys
+
+### Päätöksen maili
+
+ * Totea, että sähköposti on ruotsiksi
+
+### Muutospäätöksen maili
+
+ * Klikkaa sähköpostista linkkiä kohdasta: 
+
+   * 
    * Lue mailit
       * Totea, että samma på svenska
    * Tee muutoshakemus
