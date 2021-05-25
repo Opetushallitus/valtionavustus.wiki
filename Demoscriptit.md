@@ -17,6 +17,7 @@
  * Klikkaa "handelsregister" ja syötä:
  * "Kontaktperson": "jag"
  * "Kontaktpersonens telefonnummer med riktnummer": "09-123456789"
+ * "Landskapt": Åland
  * "Postadress": "Tiekatu 1"
  * "Postnummer": "00100"
  * "Postanstalt": "Helsingforssen"
