@@ -10,6 +10,19 @@
  * Klikkaa "Julkaistu"
  * Klikkaa "hakulomake" -> "linkki hakuun **ruotsiksi**"
 
+### Luo hakemus:
+ * Syötä kenttään "Din e-postadress" oma sähköpostiosoitteesi ja klikkaa "Skapa ny ansökan"
+ * Lue sähköpostisi ja klikkaa linkkiä kohdasta "denna länk"
+ * Syötä FO numret: "2050864-5" ja klikkaa Sök
+ * Klikkaa "handelsregister" ja syötä:
+ * "Kontaktperson": "jag"
+ * "Kontaktpersonens telefonnummer med riktnummer": "09-123456789"
+ * "Postadress": "Tiekatu 1"
+ * "Postnummer": "00100"
+ * "Postanstalt": "Helsingforssen"
+ * Klikkaa "Universitet"
+ * ""
+
    * Luo hakemus ruotsiksi
    * Tee päätös
    * Lue mailit
