@@ -21,7 +21,20 @@
  * "Postnummer": "00100"
  * "Postanstalt": "Helsingforssen"
  * Klikkaa "Universitet"
- * ""
+ * "Kontonummer i IBAN-format": "FI49 5000 9420 0287 30"
+ * "Bankens BIC/SWIFT-kod": "NDEAFIHH"
+ * "Läroanstaltens namn": "Ylismäen ala-asteen yläkoulu"
+ * "Läroanstaltens adress": "Ylismäen alamäkitie 1"
+ * "Läroanstaltens undervisningsspråk" -> "Finska"
+ * "Året då kommunen för första gången godkände läroanstaltens läroplan för grundläggande konstundervisning": 1700
+ * "Året då kommunen godkände den läroplan för grundläggande konstundervisning som nu är i bruk": 1700
+ * "Det kommunala organ som godkände läroplanen": Kunnanvaltuusto
+ * "Verksamhetens mål": skapa vågor
+ * "Beskrivning av verksamheten": Vi är handlingsmän
+ * "Utvärdering av verksamheten och ekonomin": Mycket bra
+ * "Person med befogenhet att underteckna ansökan": Pekka Töpöhäntä 
+ * "E-post": pekka@example.com
+ * Klikkaa ylälaidasta lähetä, eli "Sänd för behandling"
 
    * Luo hakemus ruotsiksi
    * Tee päätös
