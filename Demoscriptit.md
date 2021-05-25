@@ -1,4 +1,25 @@
 # VA-99: Ruotsinkieliset käännökset muutoshakemuslomakkeelle
+## VA-99-7: mailien käännökset
+
+###  Luo valtionavustustus:
+ * Mene sivulle: https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=395
+ * Clikkaa "kopioi uuden pohjaksi" ja syötä tiedot:
+ * Asianumero: "340/2015"
+ * Haun nimi: "käännetyt saateviestit" / "översatta omslagsmeddelanden"
+ * Hakuajan alkupäivä: "1.1.2021 0.00"
+ * Klikkaa "Julkaistu"
+ * Klikkaa "hakulomake" -> "linkki hakuun **ruotsiksi**"
+
+   * Luo hakemus ruotsiksi
+   * Tee päätös
+   * Lue mailit
+      * Totea, että samma på svenska
+   * Tee muutoshakemus
+   * Tee muutoshakemukseen päätös
+   * Lue mailit
+      * Totea, että samma på svenska
+
+
    * (VA-99-2) Mene sivulle: https://testi.valtionavustukset.oph.fi/muutoshakemus/paatos?user-key=436784b92d9c788cbf01fb5bae80795812dea7ecd8b3bb2f6f0afec891920c4f&lang=sv
       * Totea, että otsikot ovat ruotsiksi
    * (VA-99-2) Mene sivulle: https://testi.valtionavustukset.oph.fi/muutoshakemus?lang=sv&user-key=001005c6f61c161cfda2fdc7bdb7369cff4045270dc31177f7cc956bdf0c6c2d&avustushaku-id=392
