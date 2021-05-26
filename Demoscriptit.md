@@ -71,7 +71,7 @@
  * Syötä perustelut: "ja ja mycket bra."
  * Klikkaa "tee päätös ja lähetä hakijalle" 
  * Lue mailit
- * Totea, että sähköposti on ruotsiksi
+ * Totea, että sähköposti on ruotsiksi. Totea, että otsikko on ruotsiksi (VA-99-8)
 
 
    * (VA-99-2) Mene sivulle: https://testi.valtionavustukset.oph.fi/muutoshakemus/paatos?user-key=436784b92d9c788cbf01fb5bae80795812dea7ecd8b3bb2f6f0afec891920c4f&lang=sv
