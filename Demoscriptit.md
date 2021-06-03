@@ -1,3 +1,15 @@
+# VA-66: Sisaltomuutos
+
+## VA-66-2: hakija tekee sisaltomuutoshakemuksen
+1. Tee muutoshakukelpoinen hakemus
+2. Mene muutoshakemukseen
+3. Nayta etta muutoshakemussivulla on hae muutos sisaltoon checkbox
+4. paina checkbox
+5. tayta perustelut
+6. klikkaa laheta muutohakemus nappainta
+7. totea etta kaikki sujui kuin rasvattu
+
+
 # VA-99: Ruotsinkieliset käännökset muutoshakemuslomakkeelle
 ## VA-99-7: mailien käännökset
 
