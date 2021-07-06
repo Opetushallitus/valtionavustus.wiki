@@ -22,4 +22,4 @@
 
 ## VA-66-7 ja VA-66-10:
 
-Lisätty tietokantaan not null muutoshakemuksen `haen_sisaltomuutosta` ja `haen_kayttoajan_pidennystä` -sarakkeisiin sillä niiden pitäisi olla aina booleaneja. Lisätty myös samanlainen check constrait sisältömuutokselle kuin käyttöajan pidennykselle (kun haetaan sisältömuutosta, perustelu ei voi olla null)
+Lisätty tietokantaan not null muutoshakemuksen `haen_sisaltomuutosta` ja `haen_kayttoajan_pidennystä` -sarakkeisiin sillä niiden pitäisi olla aina booleaneja. Lisätty myös samanlainen check constraint sisältömuutokselle kuin käyttöajan pidennykselle (kun haetaan sisältömuutosta, perustelu ei voi olla null)
