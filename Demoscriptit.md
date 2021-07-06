@@ -19,3 +19,7 @@
 4. Totea, että Hyväksytyt muutokset -kohdassa lukee "Haettu muutos hankkeen sisältöön tai toteutustapaan" (VA-66-5)
 5. Klikkaa "Tee päätös ja lähetä hakijalle"
 6. Avaa päätösdokumentti ja totea, että myös hakijalle näkyvässä päätöksessä lukee Asia-kohdassa "Muutoshakemus hankesuunnitelman sisältöön tai toteutustapaan" ja hyväksytyt muutokset -kohdassa lukee "Haettu muutos hankkeen sisältöön tai toteutustapaan" (VA-66-5)
+
+## VA-66-7 ja VA-66-10:
+
+Lisätty tietokantaan not null muutoshakemuksen `haen_sisaltomuutosta` ja `haen_kayttoajan_pidennystä` -sarakkeisiin sillä niiden pitäisi olla aina booleaneja. Lisätty myös samanlainen check constrait sisältömuutokselle kuin käyttöajan pidennykselle (kun haetaan sisältömuutosta, perustelu ei voi olla null)
