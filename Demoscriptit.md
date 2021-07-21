@@ -53,7 +53,8 @@
   - Siirry päätös välilehdelle
   - Klikkaa sivun lopusta `Lähetä 1 päätöstä` ja sitten `Vahvista lähetys`
 
-#### The sisältömuutos de
+#### The sisältömuutos demo
+
 - Mene muutoshakusivulle (löytyy mailista)
   - Valitse `Haen muutosta hankkeen sisältöön tai toteutustapaan`
   - Kuvaile muutokset `Muutetaan kaikki`
