@@ -1,6 +1,6 @@
 ## VA-66 Muutospäätösprosessi: Sisältomuutos
 
-#### Valmistautuminen demoon eli avustushaku ja hakemus
+#### Valmistautuminen demoon eli avustushaun luonti ja hakemuksen hyväksyminen
 
 - Kopioi uusi avustushaku pohjasta ja : https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=417
 - Julkaise avustushaku täyttämällä seuraavat tiedot
