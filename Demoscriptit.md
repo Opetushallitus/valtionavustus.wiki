@@ -1,4 +1,6 @@
-# VA-66: The Sisältomuutos Demoscripti
+## VA-66 Muutospäätösprosessi: Sisältomuutos
+
+#### Valmistautuminen eli avustushaku ja hakemus
 
 - Kopioi uusi avustushaku pohjasta ja : https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=417
 - Julkaise avustushaku täyttämällä seuraavat tiedot
@@ -51,7 +53,7 @@
   - Siirry päätös välilehdelle
   - Klikkaa sivun lopusta `Lähetä 1 päätöstä` ja sitten `Vahvista lähetys`
 
-Thö sisältömuutos:
+#### The sisältömuutos de
 - Mene muutoshakusivulle (löytyy mailista)
   - Valitse `Haen muutosta hankkeen sisältöön tai toteutustapaan`
   - Kuvaile muutokset `Muutetaan kaikki`
