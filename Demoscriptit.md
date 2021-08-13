@@ -1,3 +1,9 @@
+## OPHY-182: SNYK / OWASP automaattinen haavoittuvuuksien skannaus
+
+#### OPHY-182-1
+
+Lisätty Jenkinsiin uusi job joka tekee haavoittuvuuksien skannauksen Clojure-projektien riippuvuuksille automaattisesti kerran päivässä sekä kun masteriin lisätään uutta.
+
 ## VA-66 Muutospäätösprosessi: Sisältomuutos
 
 #### Valmistautuminen demoon eli avustushaun luonti ja hakemuksen hyväksyminen
