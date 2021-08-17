@@ -10,8 +10,8 @@ Päivitetty seuraavat riippuvuudet uudempiin versioihin: commons-io, Bouncy Cast
 
 #### OPHY-182-3 (va-admin-ui)
 
-Päivitetty haavoittuvuuksia sisältäneet riippuvuudet uudempiin versioihin: react, react-dom, clojurescript, jackson
-Hiljennetty väärä positiivinen CVE-2020-8910 google closure library -kirjastossa ja ei meihin vaikuttava CVE-2020-8908 closure compiler unshaded -kirjastossa
+- Päivitetty haavoittuvuuksia sisältäneet riippuvuudet uudempiin versioihin: react, react-dom, clojurescript, jackson
+- Hiljennetty väärä positiivinen CVE-2020-8910 google closure library -kirjastossa ja ei meihin vaikuttava CVE-2020-8908 closure compiler unshaded -kirjastossa
 
 ## VA-66 Muutospäätösprosessi: Sisältomuutos
 
