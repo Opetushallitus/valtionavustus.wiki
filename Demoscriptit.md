@@ -4,6 +4,10 @@
 
 Lisätty Jenkinsiin uusi job joka tekee haavoittuvuuksien skannauksen Clojure-projektien riippuvuuksille automaattisesti kerran päivässä sekä kun masteriin lisätään uutta.
 
+#### OPHY-182-2 (soresu-form)
+
+Päivitetty seuraavat riippuvuudet uudempiin versioihin: commons-io, Bouncy Castle, guava, postgresql, compojure-api, pantomime, postgresql, cheshire, jackson, clj-yaml, ring-swagger-ui
+
 ## VA-66 Muutospäätösprosessi: Sisältomuutos
 
 #### Valmistautuminen demoon eli avustushaun luonti ja hakemuksen hyväksyminen
