@@ -13,6 +13,11 @@ Päivitetty seuraavat riippuvuudet uudempiin versioihin: commons-io, Bouncy Cast
 - Päivitetty haavoittuvuuksia sisältäneet riippuvuudet uudempiin versioihin: react, react-dom, clojurescript, jackson
 - Hiljennetty väärä positiivinen CVE-2020-8910 google closure library -kirjastossa ja ei meihin vaikuttava CVE-2020-8908 closure compiler unshaded -kirjastossa
 
+#### OPHY-182-5 (va-hakija)
+
+- Päivitetty haavoittuvuuksia sisältäneet riippuvuudet uudempiin versioihin: commons-compress, tika-core, tika-parsers
+- Hiljennetty kuukaudeksi Jdom2 CVE-2021-33813, josta uusi versio korjauksella ei ole vielä julkaistu
+
 ## VA-66 Muutospäätösprosessi: Sisältomuutos
 
 #### Valmistautuminen demoon eli avustushaun luonti ja hakemuksen hyväksyminen
