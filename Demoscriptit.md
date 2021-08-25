@@ -39,7 +39,7 @@ Päivitetty seuraavat riippuvuudet uudempiin versioihin: commons-io, Bouncy Cast
 #### OPHY-182-6 (va-virkailija)
 
 - Päivitetty haavoittuvuuksia sisältäneet riippuvuudet uudempiin versioihin: clj-ssh (fork), http4j:n riippuvuudet, xmlgraphics-commons, batik*, clj-pdf, 
-- Hiljennetty alpn-api-1.1.3.v20160715.jar, koska konsensuksen mukaan haavoittuvuus on implementaatiossa, ei API:ssa
+- Hiljennetty alpn-api-1.1.3.v20160715.jar, koska haavoittuvuus on implementaatiossa, ei API:ssa
 - Poistettu clj-ssh:n depsu jsch.agentproxy.usocket-nc
 - Otettu testeissä käyttöön maksatuspalveu "Handi" SFTP-palvelin, jotta saadaan testattua, ettei maksupalautteen hakeminen hajoa depsujen päivityksessä.
 
