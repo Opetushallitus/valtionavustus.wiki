@@ -1,3 +1,21 @@
+## VA-123: VA-järjestelmän pitäisi huomauttaa, jos avustushaku on merkattu muutoshakukelpoiseksi,  mutta muutoshakemuksen vaatimia kenttiä puuttuu
+
+#### VA-123-1:
+1. Mene https://testi.virkailija.valtionavustukset.oph.fi/admin/form-editor/?avustushaku=430
+2. Kopioi uuden hakemuksen pohjaksi
+3. Aseta asianumero
+4. Klikkaa HAKULOMAKE tabi auki
+5. Totea että lomakkeella ei ole muutoshakukelvottumuus varoituksia
+6. Poista yhteyshenkilö tekstikenttä ja paina tallenna
+7. totea että muutoshakukelvottomuus banneri tuli esiin
+8. klikkaa banneri auki
+9. totea että listassa on puuttuvan kentän id (applicant-name)
+
+#### VA-123-2:
+1. Mene https://testi.virkailija.valtionavustukset.oph.fi/admin/form-editor/?avustushaku=430
+2. Klikkaa HAKULOMAKE tabi auki
+3. Selaile lomaketta ja totea että kenttien yläotsikon oikealla puolella on kyseisen kentän tunniste, joka on sama kuin jsonissa.
+
 ## OPHY-182: SNYK / OWASP automaattinen haavoittuvuuksien skannaus
 
 #### OPHY-182-1
