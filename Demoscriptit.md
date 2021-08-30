@@ -1,7 +1,7 @@
 ## VA-123: VA-järjestelmän pitäisi huomauttaa, jos avustushaku on merkattu muutoshakukelpoiseksi,  mutta muutoshakemuksen vaatimia kenttiä puuttuu
 
 #### VA-123-1:
-1. Mene https://testi.virkailija.valtionavustukset.oph.fi/admin/form-editor/?avustushaku=430
+1. Mene https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=430
 2. Kopioi uuden hakemuksen pohjaksi
 3. Aseta asianumero
 4. Klikkaa HAKULOMAKE tabi auki
