@@ -32,7 +32,12 @@
    * Hankkeen vaikutukset: Virkailijoiden työllistäminen
    * Hankkeen alkamisaika: tänään
    * Hankkeen päättymisaika: 14.7.2044
-   * 
+   * Onko kustannukset ilmoitettu arvonlisäverollisina: Kyllä
+   * Henkilöstömenot: liksat / 100
+   * Matkamenot: taksit / 500
+   * Omarahoitus: 120
+* Klikkaa "lähetä käsiteltäväksi"
+
 
 
 
