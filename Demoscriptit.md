@@ -48,7 +48,14 @@
 * Klikkaa hakujen hallinta
 * Klikkaa Tila: "ratkaistu"
 * Klikkaa päätös -> "lähetä 1 päätöstä" -> "vahvista lähetys"
+* Klikkaa saamastasi päätösmailista muutoshakemuksen linkkiä
+* Syötä:
+   * Haen muutosta hankkeen sisältöön: Tehdään vielä enemmän muutoshakemuksia
+   * Haen pidennystä avustuksen käyttöaikaan: käyttöpäivä: tulevaisuuteen, perustelut: "Oon just lähdössä lomille lomps"
+   * Budjetti: Henkilöstömenot "550", Matkamenot "50", Perustelut: "Mennäänkin dösällä"
+* Klikkaa "Lähetä käsiteltäväksi"
 * 
+
 
 
 
