@@ -37,7 +37,18 @@
    * Matkamenot: taksit / 500
    * Omarahoitus: 120
 * Klikkaa "lähetä käsiteltäväksi"
-
+* Mene sivulle https://testi.virkailija.valtionavustukset.oph.fi/
+* Syötä "avustushaku"-hakukenttään "osiokohtainen hyväksyntä"
+* Klikkaa hakua "osiokohtainen hyväksyntä"
+* Syötä hakuajan päättymispäivä menneisyyteen.
+* Klikkaa "hakemusten arvionti"
+* Ukota Takinkääntöhanke, valmistelija: "_ valtionavustus". Sulje klikkaamalla X
+* Klikkaa hakemuksen tila: "hyväksytty"
+* Klikkaa talousarvio: "menokohtainen erittely"
+* Klikkaa hakujen hallinta
+* Klikkaa Tila: "ratkaistu"
+* Klikkaa päätös -> "lähetä 1 päätöstä" -> "vahvista lähetys"
+* 
 
 
 
