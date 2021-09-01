@@ -9,7 +9,17 @@
 * Klikkaa "hakulomake"
 * Klikkaa "linkki hakuun -> suomeksi"
 * Syötä sähköpostiosoitteesi ja klikkaa "luo uusi hakemus"
-* Klikkaa linkkiä 
+* Klikkaa sähköpostissa saamaasi linkkiä
+* Syötä Y-tunnus: 2050864-5 ja klikkaa "hae"
+* Syötä:
+   * hakijan virallinen sähköpostiosoite: sinun email-osoite
+   * yhteyshenkilö: Teppo Testaaja
+   * puh.no: 123456789
+   * omistajatyyppi: Kunta
+   * maakunta: ahvenanmaa
+   * allekirjoitusoikeuden omaava henkilö: "minä"
+   * sähköposti: sun mailiosoite
+
 
 ## OPHY-182: SNYK / OWASP automaattinen haavoittuvuuksien skannaus
 
