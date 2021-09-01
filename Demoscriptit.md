@@ -19,6 +19,21 @@
    * maakunta: ahvenanmaa
    * allekirjoitusoikeuden omaava henkilö: "minä"
    * sähköposti: sun mailiosoite
+   * IBAN: FI95 6682 9530 0087 65
+   * BIC: OKOYFIHH
+   * Nuorten määrä: 1
+   * Aikuisten määrä: 1
+   * Hankkeen nimi: Takinkääntöhanke
+   * Mitä kieliryhmiä: suomi
+   * Valitse avustuskohteet: opetuksen lisääminen
+   * Tavoite: Hakea muutoksia hankkeeseen
+   * Toiminta: Muutoksien hakeminen hankkeeseen
+   * Budjetti: Niin paljon kun liikenee
+   * Hankkeen vaikutukset: Virkailijoiden työllistäminen
+   * Hankkeen alkamisaika: tänään
+   * Hankkeen päättymisaika: 14.7.2044
+   * 
+
 
 
 ## OPHY-182: SNYK / OWASP automaattinen haavoittuvuuksien skannaus
