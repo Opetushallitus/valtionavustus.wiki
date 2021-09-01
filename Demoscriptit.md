@@ -62,7 +62,8 @@
    * Kuvaa hyväksytyt muutokset: "kaikki hyväksytään"
    * Perustelut: "Tosi hyvältä kuulostaa"
 * Klikkaa "tee päätös ja lähetä hakijalle"
-
+* Totea, että saamasi päätössähköposti on allaolevan kaltainen (VA-142-6):
+![email VA-142-6](images/VA-142-6.png)
 
 
 ## OPHY-182: SNYK / OWASP automaattinen haavoittuvuuksien skannaus
