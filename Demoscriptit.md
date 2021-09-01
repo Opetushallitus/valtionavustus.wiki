@@ -54,8 +54,14 @@
    * Haen pidennystä avustuksen käyttöaikaan: käyttöpäivä: tulevaisuuteen, perustelut: "Oon just lähdössä lomille lomps"
    * Budjetti: Henkilöstömenot "550", Matkamenot "50", Perustelut: "Mennäänkin dösällä"
 * Klikkaa "Lähetä käsiteltäväksi"
-* 
-
+* Mene sivulle: https://testi.virkailija.valtionavustukset.oph.fi/admin/
+* Klikkaa "hakemusten arviointi"
+* Klikkaa "takinkääntöhanke"
+* Klikkaa "muutoshakemukset"
+* Syötä:
+   * Kuvaa hyväksytyt muutokset: "kaikki hyväksytään"
+   * Perustelut: "Tosi hyvältä kuulostaa"
+* Klikkaa "tee päätös ja lähetä hakijalle"
 
 
 
