@@ -1,3 +1,16 @@
+## VA-142: Mahdollista osiokohtainen hyväksyntä muutoshakemuksessa
+* Mene sivulle https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=432
+* Klikkaa "kopio uuden pohjaksi"
+* Syötä:
+   * Asianumero: 340/2015
+   * Haun nimi: Osiokohtainen hyväksyntä
+   * Hakuaika: eilen
+   * Tila: Julkaistu
+* Klikkaa "hakulomake"
+* Klikkaa "linkki hakuun -> suomeksi"
+* Syötä sähköpostiosoitteesi ja klikkaa "luo uusi hakemus"
+* Klikkaa linkkiä 
+
 ## OPHY-182: SNYK / OWASP automaattinen haavoittuvuuksien skannaus
 
 #### OPHY-182-1
