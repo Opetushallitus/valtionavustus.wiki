@@ -1,4 +1,22 @@
 ## VA-142: Mahdollista osiokohtainen hyväksyntä muutoshakemuksessa
+
+#### VA-142-3 Virkailijan käli
+Yleistä katselmoijalle
+* Käännetty useita filuja typescriptiksi omissa commiteissa, jotta muutosten teko olisi helpompaa. Tyypitykset yritetty löytää clojure apin rajapintojen schemoista.
+* Vanhat testit kopioitu `legacy.` prefixillä uusiin tiedostoihin, ideana ollut varmistaa ettei vanha toiminnallisuus ole mennyt rikki ja samalla säilyttää selkeämpi git historia originaali filuissa
+* `?muutoshakemus-osiokohtainen-hyvaksynta=false` url parametrilla pystyy forcettamaan testissä ja lokaalisti osiokohtaisen päälle `=true` tai pois `=false`
+
+Demo
+* Mene sivulle https://testi.virkailija.valtionavustukset.oph.fi/avustushaku/447/hakemus/1284/muutoshakemukset/
+* Klikkaa ensimmäiseen muutoshakemukseen 1.10.2021
+* Huomaa että uusi käyttöpäivä on hyväksytty, mutta budjetti hylätty ja sisältö hyväksytty muutettuna
+* Klikkaa uuteen muutoshakemukseen 4.10.2021
+* Huomaa joka osiolle on oma hyväksyntä
+* Esikatselu ei tee mitään (siitä on oma taski)
+* Klikkaa "Sisältö ja toteutustapa" osiossa "Hyväksytään muutettuna" ja huomaa ilmestynä keltainen ohjeteksti boksi
+
+
+#### VA-142-6 Hakijalle lähtevän mailin muutos
 * Mene sivulle https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=432
 * Klikkaa "kopio uuden pohjaksi"
 * Syötä:
