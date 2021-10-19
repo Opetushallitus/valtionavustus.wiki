@@ -7,8 +7,9 @@
 * Huomaa uusi käli per Haettu muutos esim Budjetti ja sen alla päätös budjettiin
 * Ihailtuasi uutta käliä klikkaa **Sulje**
 * Scrollaa ylös ja valitse aikaisempi **Muutoshakemus 1.10.2021**
-* Klikkaa Päätösdokumentti: alla olevaa linkkiä
+* Klikkaa Päätösdokumentti: alla olevaa päätösdokumentti linkkiä
 * Huomaa päätöksen samat tyylimuutokset kuin esikatselussa
+* Voit vertailla päätöksen tyylejä muutoshakemus tabin sisällön kanssa, hieman erilaiset
 
 #### VA-142-3 Virkailijan käli
 Yleistä katselmoijalle
