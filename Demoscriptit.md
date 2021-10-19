@@ -1,5 +1,15 @@
 ## VA-142: Mahdollista osiokohtainen hyväksyntä muutoshakemuksessa
 
+#### VA-142-5 Päätösdokkari
+* Mene sivulle https://testi.virkailija.valtionavustukset.oph.fi/avustushaku/447/hakemus/1284/muutoshakemukset/
+* Valitse päätökset eri muutoksille
+* Klikkaa **Esikatsele päätösdokumentti**
+* Huomaa uusi käli per Haettu muutos esim Budjetti ja sen alla päätös budjettiin
+* Ihailtuasi uutta käliä klikkaa **Sulje**
+* Scrollaa ylös ja valitse aikaisempi **Muutoshakemus 1.10.2021**
+* Klikkaa Päätösdokumentti: alla olevaa linkkiä
+* Huomaa päätöksen samat tyylimuutokset kuin esikatselussa
+
 #### VA-142-3 Virkailijan käli
 Yleistä katselmoijalle
 * Käännetty useita filuja typescriptiksi omissa commiteissa, jotta muutosten teko olisi helpompaa. Tyypitykset yritetty löytää clojure apin rajapintojen schemoista.
