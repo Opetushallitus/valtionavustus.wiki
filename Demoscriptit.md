@@ -94,6 +94,11 @@ Demo
 * Totea, että saamasi päätössähköposti on allaolevan kaltainen (VA-142-6):
 ![email VA-142-6](images/VA-142-6.png)
 
+#### VA-142-4 Hakijan käli
+
+- Avaa yllä olevasta mailista löytyvästä linkistä muutoshakemus
+- Huomaa päätöksen tyylimuutokset
+- Huomaa että osioissa omat hyväksymistilat
 
 ## OPHY-182: SNYK / OWASP automaattinen haavoittuvuuksien skannaus
 
