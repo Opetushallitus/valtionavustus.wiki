@@ -1,4 +1,5 @@
 
+
 ### 4.11.2021
 
 Paikalla: Mika, Horttis, Anttu
