@@ -1,3 +1,8 @@
+## OPHY-372: VA-järjestelmä ei saa lähettää selvityslomakkeita virkailijalle
+Yleistä katselmoijalle: VA lähetti selkeästi tarkoituksella selvityslomakkeet BCC:nä virkailijalle,
+ja tälle oli testit joten oli toivottu ominaisuus. Muutettu niin, että lomakkeita ei lähetetä virkailijalle piiloviitteenä.
+Ominaisuus `dont-send-loppuselvityspyynto-to-virkailija`-feature-flagin takana.
+
 ## VA-142: Mahdollista osiokohtainen hyväksyntä muutoshakemuksessa
 
 #### VA-142-5 Päätösdokkari
