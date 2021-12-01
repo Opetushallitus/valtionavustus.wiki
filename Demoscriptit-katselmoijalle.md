@@ -57,6 +57,13 @@ Valmistelu
 1. Syötä joku PDF-tiedosto kohtaan "kirjanpidon pääkirjaote"
 1. Valitse "Hankkeesta/toiminnasta on esitetty ehdotuksia OPH:n hyvien käytäntöjen portaaliin." -> "Ei"
 1. Klikkaa "lähetä käsiteltäväksi"
+1. Mene admin-kälissä "Hakemusten arviointi" -> "Talousarviohanke" -> "loppuselvitys"
+1. Syötä kohtaan "asiatarkastus" teksti "joo tosi asiallista" ja klikkaa "hyväksy asiatarkastus"-nappia
+1. scrollaa sivun loppuun ja klikkaa "hyväksy taloustarkastus ja lähetä viesti"
+1. scrollaa sivun loppuun ja totea, että (VA-141-6-2)
+   1. Laatikossa lukee "Taloustarkastettu ja lähetetty hakijalle"
+   1. Lähetyshetki on tämä hetki
+   1. Lähettäjän nimi on "_ valtionavustus" (eli etunimi + sukunimi)
 
 
 ## OPHY-372: VA-järjestelmä ei saa lähettää selvityslomakkeita virkailijalle
