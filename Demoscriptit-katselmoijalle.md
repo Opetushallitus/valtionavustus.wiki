@@ -2,54 +2,54 @@
 
 ### Valmistelu
 
-Kopioi uusi avustushaku pohjasta: https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=417
-Julkaise avustushaku täyttämällä tiedot
-Asianumero: 66/2021
-Hakuaika: 1.1.2021 00.00 - 31.12.2021 23.59
-Tila: Julkaistu
-Mene hakulomake tabille ja avaa haku uuteen välilehteen "Linkki hakuun" linkistä
-Aloita hakemuksen täyttäminen omalla sähköpostiosoitteella
-Anna Y-tunnukseksi 2447229-9
-Täytä hakemus
-Hakijan virallinen sähköpostiosoite: <oma maili>
-Yhteyshenkilö: <oma nimi>
-Puhelinnumero: 09123457
-Postiosoite: Yliopistonkatu 4
-Postinumero: 00100
-Postitoimipaikka: Helsinki
-Maakunta: Uusimaa
-Omistajatyyppi: Liiketaloudellisin perustein toimia yhtiö
-Asiointikieli: Suomi
-Allekirjoituksen omaava henkilö: <oma nimi> ja <oma sähköposti>
-Tilinumero IBAN-muodossa: FI95 6682 9530 0087 65
-Pankin BIC/SWIFT-koodi: OKOYFIHH
-Hankkeen nimi: Testihanke
-Onko kyseessä yhteishanke? Ei
-Hanke pähkinänkuoressa: Testataan sisältömuutoksen hakemista
-Tavoitteet: Ei tavoitteita
-Suunniteltu painopisteiden mukainen toiminta: Ei suunnitelmia
-Toimenpiteet tulosten ja tuotosten levittämiseksi: Ei toimenpiteitä
-Miten hanketta arvioidaan? Ei arvioida
-Suunniteltu alkamisaika: 1.9.2021
-Suunniteltu päättymisaika: 31.12.2021
-Onko kustannukset ilmoitettu arvonlisäverollisina? Kyllä
-Henkilöstömenot: Selite: Palkat, Yhteensä €: 100000
-Omarahoitus: 20000
-Lähetä hakemus käsiteltäväksi
-Sulje avustushaku
-Palaa takaisin virkailijan näkymään haun tiedot välilehdelle
-Muuta hakuajan loppu menneisyyteen esim. 1.1.2021 23.59
-Hyväksy hakemus
-Siirry hakemusten arviointi välilehdelle
-Ukota "_ valtionavustus" hakemuksen valmistelijaksi
-Valitse talousarvio-osiosta Menokohtainen erittely
-Valitse hakemuksen tilaksi Hyväksytty
-Ratkaise avustushaku
-Siirry takaisin haun tiedot välilehdelle
-Aseta avustushaun tilaksi Ratkaistu
-Lähetä päätökset
-Siirry päätös välilehdelle ja scrollaa sivun loppuun
-Klikkaa sivun lopusta Lähetä 1 päätöstä ja sitten Vahvista lähetys
+> Kopioi uusi avustushaku pohjasta: https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=417
+> Julkaise avustushaku täyttämällä tiedot
+> Asianumero: 66/2021
+> Hakuaika: 1.1.2021 00.00 - 31.12.2021 23.59
+> Tila: Julkaistu
+> Mene hakulomake tabille ja avaa haku uuteen välilehteen "Linkki hakuun" linkistä
+> Aloita hakemuksen täyttäminen omalla sähköpostiosoitteella
+> Anna Y-tunnukseksi 2447229-9
+> Täytä hakemus
+> Hakijan virallinen sähköpostiosoite: <oma maili>
+> Yhteyshenkilö: <oma nimi>
+> Puhelinnumero: 09123457
+> Postiosoite: Yliopistonkatu 4
+> Postinumero: 00100
+> Postitoimipaikka: Helsinki
+> Maakunta: Uusimaa
+> Omistajatyyppi: Liiketaloudellisin perustein toimia yhtiö
+> Asiointikieli: Suomi
+> Allekirjoituksen omaava henkilö: <oma nimi> ja <oma sähköposti>
+> Tilinumero IBAN-muodossa: FI95 6682 9530 0087 65
+> Pankin BIC/SWIFT-koodi: OKOYFIHH
+> Hankkeen nimi: Testihanke
+> Onko kyseessä yhteishanke? Ei
+> Hanke pähkinänkuoressa: Testataan sisältömuutoksen hakemista
+> Tavoitteet: Ei tavoitteita
+> Suunniteltu painopisteiden mukainen toiminta: Ei suunnitelmia
+> Toimenpiteet tulosten ja tuotosten levittämiseksi: Ei toimenpiteitä
+> Miten hanketta arvioidaan? Ei arvioida
+> Suunniteltu alkamisaika: 1.9.2021
+> Suunniteltu päättymisaika: 31.12.2021
+> Onko kustannukset ilmoitettu arvonlisäverollisina? Kyllä
+> Henkilöstömenot: Selite: Palkat, Yhteensä €: 100000
+> Omarahoitus: 20000
+> Lähetä hakemus käsiteltäväksi
+> Sulje avustushaku
+> Palaa takaisin virkailijan näkymään haun tiedot välilehdelle
+> Muuta hakuajan loppu menneisyyteen esim. 1.1.2021 23.59
+> Hyväksy hakemus
+> Siirry hakemusten arviointi välilehdelle
+> Ukota "_ valtionavustus" hakemuksen valmistelijaksi
+> Valitse talousarvio-osiosta Menokohtainen erittely
+> Valitse hakemuksen tilaksi Hyväksytty
+> Ratkaise avustushaku
+> Siirry takaisin haun tiedot välilehdelle
+> Aseta avustushaun tilaksi Ratkaistu
+> Lähetä päätökset
+> Siirry päätös välilehdelle ja scrollaa sivun loppuun
+> Klikkaa sivun lopusta Lähetä 1 päätöstä ja sitten Vahvista lähetys
 
 ### Itse demo:
 
