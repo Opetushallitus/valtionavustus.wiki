@@ -7,7 +7,7 @@ Valmistelu
 1. Kopioi uusi avustushaku pohjasta: https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=417
 1. Julkaise avustushaku täyttämällä tiedot
 1. Asianumero: 66/2021
-1. Hakuaika: 1.1.2021 00.00 - 31.12.2021 23.59
+1. Hakuaika: 1.1.2021 00.00 - 31.12.2022 23.59
 1. Tila: Julkaistu
 1. Mene hakulomake tabille ja avaa haku uuteen välilehteen "Linkki hakuun" linkistä
 1. Aloita hakemuksen täyttäminen omalla sähköpostiosoitteella
