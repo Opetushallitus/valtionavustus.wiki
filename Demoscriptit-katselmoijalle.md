@@ -25,9 +25,9 @@ Valmistelu
 1. Allekirjoituksen omaava henkilö: <oma nimi> ja <oma sähköposti>
 1. Tilinumero IBAN-muodossa: FI95 6682 9530 0087 65
 1. Pankin BIC/SWIFT-koodi: OKOYFIHH
-1. Hankkeen nimi: Testihanke
+1. Hankkeen nimi: Talousarviohanke
 1. Onko kyseessä yhteishanke? Ei
-1. Hanke pähkinänkuoressa: Testataan sisältömuutoksen hakemista
+1. Hanke pähkinänkuoressa: Testataan talousarvion tarkastamista
 1. Tavoitteet: Ei tavoitteita
 1. Suunniteltu painopisteiden mukainen toiminta: Ei suunnitelmia
 1. Toimenpiteet tulosten ja tuotosten levittämiseksi: Ei toimenpiteitä
