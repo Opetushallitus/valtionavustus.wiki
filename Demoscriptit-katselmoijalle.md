@@ -38,23 +38,25 @@ Valmistelu
 1. Henkilöstömenot: Selite: Palkat, Yhteensä €: 100000
 1. Omarahoitus: 20000
 1. Lähetä hakemus käsiteltäväksi
-1. Sulje avustushaku
 1. Palaa takaisin virkailijan näkymään haun tiedot välilehdelle
 1. Muuta hakuajan loppu menneisyyteen esim. 1.1.2021 23.59
-1. Hyväksy hakemus
 1. Siirry hakemusten arviointi välilehdelle
 1. Ukota "_ valtionavustus" hakemuksen valmistelijaksi
-1. Valitse talousarvio-osiosta Menokohtainen erittely
-1. Valitse hakemuksen tilaksi Hyväksytty
-1. Ratkaise avustushaku
 1. Siirry takaisin haun tiedot välilehdelle
 1. Aseta avustushaun tilaksi Ratkaistu
-1. Lähetä päätökset
 1. Siirry päätös välilehdelle ja scrollaa sivun loppuun
 1. Klikkaa sivun lopusta Lähetä 1 päätöstä ja sitten Vahvista lähetys
 
 ### Itse demo:
 
+1. Mene "loppuselvitys" - tabille
+1. Klikkaa "lähetä loppuselvityspyynnöt"
+1. Lue sähköpostisi ja klikkaa siinä olevaa linkkiä ("loppuselvityslomake löytyy osoitteesta ....")
+1. Täytä kaikkiin pakollisiin kenttiin (joissa tähti *) teksti "en osaa sanoa"
+1. Valitse tuotokset -> muu tuotos
+1. Syötä joku PDF-tiedosto kohtaan "kirjanpidon pääkirjaote"
+1. Valitse "Hankkeesta/toiminnasta on esitetty ehdotuksia OPH:n hyvien käytäntöjen portaaliin." -> "Ei"
+1. Klikkaa "lähetä käsiteltäväksi"
 
 
 ## OPHY-372: VA-järjestelmä ei saa lähettää selvityslomakkeita virkailijalle
