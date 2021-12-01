@@ -2,54 +2,56 @@
 
 ### Valmistelu
 
-> Kopioi uusi avustushaku pohjasta: https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=417
-> Julkaise avustushaku täyttämällä tiedot
-> Asianumero: 66/2021
-> Hakuaika: 1.1.2021 00.00 - 31.12.2021 23.59
-> Tila: Julkaistu
-> Mene hakulomake tabille ja avaa haku uuteen välilehteen "Linkki hakuun" linkistä
-> Aloita hakemuksen täyttäminen omalla sähköpostiosoitteella
-> Anna Y-tunnukseksi 2447229-9
-> Täytä hakemus
-> Hakijan virallinen sähköpostiosoite: <oma maili>
-> Yhteyshenkilö: <oma nimi>
-> Puhelinnumero: 09123457
-> Postiosoite: Yliopistonkatu 4
-> Postinumero: 00100
-> Postitoimipaikka: Helsinki
-> Maakunta: Uusimaa
-> Omistajatyyppi: Liiketaloudellisin perustein toimia yhtiö
-> Asiointikieli: Suomi
-> Allekirjoituksen omaava henkilö: <oma nimi> ja <oma sähköposti>
-> Tilinumero IBAN-muodossa: FI95 6682 9530 0087 65
-> Pankin BIC/SWIFT-koodi: OKOYFIHH
-> Hankkeen nimi: Testihanke
-> Onko kyseessä yhteishanke? Ei
-> Hanke pähkinänkuoressa: Testataan sisältömuutoksen hakemista
-> Tavoitteet: Ei tavoitteita
-> Suunniteltu painopisteiden mukainen toiminta: Ei suunnitelmia
-> Toimenpiteet tulosten ja tuotosten levittämiseksi: Ei toimenpiteitä
-> Miten hanketta arvioidaan? Ei arvioida
-> Suunniteltu alkamisaika: 1.9.2021
-> Suunniteltu päättymisaika: 31.12.2021
-> Onko kustannukset ilmoitettu arvonlisäverollisina? Kyllä
-> Henkilöstömenot: Selite: Palkat, Yhteensä €: 100000
-> Omarahoitus: 20000
-> Lähetä hakemus käsiteltäväksi
-> Sulje avustushaku
-> Palaa takaisin virkailijan näkymään haun tiedot välilehdelle
-> Muuta hakuajan loppu menneisyyteen esim. 1.1.2021 23.59
-> Hyväksy hakemus
-> Siirry hakemusten arviointi välilehdelle
-> Ukota "_ valtionavustus" hakemuksen valmistelijaksi
-> Valitse talousarvio-osiosta Menokohtainen erittely
-> Valitse hakemuksen tilaksi Hyväksytty
-> Ratkaise avustushaku
-> Siirry takaisin haun tiedot välilehdelle
-> Aseta avustushaun tilaksi Ratkaistu
-> Lähetä päätökset
-> Siirry päätös välilehdelle ja scrollaa sivun loppuun
-> Klikkaa sivun lopusta Lähetä 1 päätöstä ja sitten Vahvista lähetys
+Valmistelu
+
+1. Kopioi uusi avustushaku pohjasta: https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=417
+1. Julkaise avustushaku täyttämällä tiedot
+1. Asianumero: 66/2021
+1. Hakuaika: 1.1.2021 00.00 - 31.12.2021 23.59
+1. Tila: Julkaistu
+1. Mene hakulomake tabille ja avaa haku uuteen välilehteen "Linkki hakuun" linkistä
+1. Aloita hakemuksen täyttäminen omalla sähköpostiosoitteella
+1. Anna Y-tunnukseksi 2447229-9
+1. Täytä hakemus
+1. Hakijan virallinen sähköpostiosoite: <oma maili>
+1. Yhteyshenkilö: <oma nimi>
+1. Puhelinnumero: 09123457
+1. Postiosoite: Yliopistonkatu 4
+1. Postinumero: 00100
+1. Postitoimipaikka: Helsinki
+1. Maakunta: Uusimaa
+1. Omistajatyyppi: Liiketaloudellisin perustein toimia yhtiö
+1. Asiointikieli: Suomi
+1. Allekirjoituksen omaava henkilö: <oma nimi> ja <oma sähköposti>
+1. Tilinumero IBAN-muodossa: FI95 6682 9530 0087 65
+1. Pankin BIC/SWIFT-koodi: OKOYFIHH
+1. Hankkeen nimi: Testihanke
+1. Onko kyseessä yhteishanke? Ei
+1. Hanke pähkinänkuoressa: Testataan sisältömuutoksen hakemista
+1. Tavoitteet: Ei tavoitteita
+1. Suunniteltu painopisteiden mukainen toiminta: Ei suunnitelmia
+1. Toimenpiteet tulosten ja tuotosten levittämiseksi: Ei toimenpiteitä
+1. Miten hanketta arvioidaan? Ei arvioida
+1. Suunniteltu alkamisaika: 1.9.2021
+1. Suunniteltu päättymisaika: 31.12.2021
+1. Onko kustannukset ilmoitettu arvonlisäverollisina? Kyllä
+1. Henkilöstömenot: Selite: Palkat, Yhteensä €: 100000
+1. Omarahoitus: 20000
+1. Lähetä hakemus käsiteltäväksi
+1. Sulje avustushaku
+1. Palaa takaisin virkailijan näkymään haun tiedot välilehdelle
+1. Muuta hakuajan loppu menneisyyteen esim. 1.1.2021 23.59
+1. Hyväksy hakemus
+1. Siirry hakemusten arviointi välilehdelle
+1. Ukota "_ valtionavustus" hakemuksen valmistelijaksi
+1. Valitse talousarvio-osiosta Menokohtainen erittely
+1. Valitse hakemuksen tilaksi Hyväksytty
+1. Ratkaise avustushaku
+1. Siirry takaisin haun tiedot välilehdelle
+1. Aseta avustushaun tilaksi Ratkaistu
+1. Lähetä päätökset
+1. Siirry päätös välilehdelle ja scrollaa sivun loppuun
+1. Klikkaa sivun lopusta Lähetä 1 päätöstä ja sitten Vahvista lähetys
 
 ### Itse demo:
 
