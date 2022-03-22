@@ -1,1 +1,1 @@
-Tyhjä!
+# VA-34-2 Väliselvityslomake aukeaa käyttäjälle preview-tilassa kun muokkaaminen on estetty (eli väliselvitys on hyväksytty)
