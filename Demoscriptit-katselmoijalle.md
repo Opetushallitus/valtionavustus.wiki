@@ -1,4 +1,4 @@
-### VA-265-6
+### VA-265
 
 VA-koodienhallinta on näkyvissä vain pääkäyttäjälle eli TA-tilejä voi hallinoida vain pääkäyttäjänä.
 
@@ -12,7 +12,13 @@ TA-tilin muokkaus
   * TA-tilin muutokset on nyt tallennettu
 * Migroituja TA-tilejä voi muokata, jos niille antaa kaikki validit tiedot
 
-
 Wanhat TA-tilit on migroitu TA-tileiksi koodienhallintaan
 * Mene sivulle: https://testi.virkailija.valtionavustukset.oph.fi/admin-ui/va-code-values/ta-tilit
 * Totea, että vanhoja TA-tilejä on populoitunut listaukseen (kaikki jolta puuttuu nimi ja vuosiluku on vanhoja ja migratoituja)
+
+TA-tilien käyttö
+* Mene https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=557
+* Scrollaa TA-tili osioon
+  * Huomaa että listassa on TA-tilien hallinnasta tutut TA-tilit
+  * Huomaa että niitä ei voi valita kuten sovittu
+ 
