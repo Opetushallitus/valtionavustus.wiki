@@ -5,6 +5,7 @@ VA-koodienhallinta on näkyvissä vain pääkäyttäjälle eli TA-tilejä voi ha
 TA-tilin muokkaus
 * Mene TA-tilien hallintaan: https://testi.virkailija.valtionavustukset.oph.fi/admin-ui/va-code-values/ta-tilit
   * Luo TA-tili esim. tiedoilla 2022, 11.22.33.44., muokkaustesti, 1000
+    * Uusi TA-tili on listan ylimpänä
   * Klikkaa kynäikonia uuden TA-tilin oikealla puolella
     * Muokkaa vähän kaikkia kenttiä esim. 2023, 22.33.44.55., muokattu, 12000
     * Klikkaa tallennusikonia
