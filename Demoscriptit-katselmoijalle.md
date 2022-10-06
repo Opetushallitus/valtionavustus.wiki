@@ -23,5 +23,9 @@ TA-tilien käyttö
 * Mene https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=557
 * Scrollaa TA-tili osioon
   * Huomaa että listassa on TA-tilien hallinnasta tutut TA-tilit
-  * Huomaa että niitä ei voi valita kuten sovittu
- 
+  * Huomaa että migroituja TA-tilejä ei voi valita 
+  * Lisää talousarviotili `VA-265 Demotili 1`
+    * Valitse koulutusaste Esiopetus, lisää toinen koulutusaste ja lähetä Varhaiskasvatus
+  * Lisää uusi talousarviotili plussasta
+    * Huomaa, että Demotili 1 löytyy listasta, mutta ei ole valittavissa, koska on jo valittu
+    * Lisää `VA-265 Demotili 2` ja sille koulutusaste Perusopetus
