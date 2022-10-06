@@ -4,7 +4,6 @@ VA-koodienhallinta on näkyvissä vain pääkäyttäjälle eli TA-tilejä voi ha
 
 TA-tilin muokkaus
 * Mene TA-tilien hallintaan: https://testi.virkailija.valtionavustukset.oph.fi/admin-ui/va-code-values/ta-tilit
-  * Huomaa, että alimmaisena on migroituja TA-tilejä olemassaolevista avustushauista. Näitä TA-tilejä ei voi muokata.
   * Luo TA-tili esim. tiedoilla 2022, 11.22.33.44., muokkaustesti, 1000
     * Uusi TA-tili on listan ylimpänä
   * Huomaa, että uuden TA-tilin poistonappi on aktiivinen
@@ -17,7 +16,9 @@ TA-tilin muokkaus
 
 Wanhat TA-tilit on migroitu TA-tileiksi koodienhallintaan
 * Mene sivulle: https://testi.virkailija.valtionavustukset.oph.fi/admin-ui/va-code-values/ta-tilit
-* Totea, että vanhoja TA-tilejä on populoitunut listaukseen (kaikki jolta puuttuu nimi ja vuosiluku on vanhoja ja migratoituja)
+  * Totea, että vanhoja TA-tilejä on populoitunut listaukseen.
+  * Kaikki listan lopussa, joilta puuttuu nimi ja vuosiluku on migratoituja.
+  * Näitä TA-tilejä ei voi muokata.
 
 TA-tilien käyttö
 * Mene https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/?avustushaku=557
