@@ -27,5 +27,5 @@ TA-tilien käyttö
   * Lisää talousarviotili `VA-265 Demotili 1`
     * Valitse koulutusaste Esiopetus, lisää toinen koulutusaste ja lähetä Varhaiskasvatus
   * Lisää uusi talousarviotili plussasta
-    * Huomaa, että Demotili 1 löytyy listasta, mutta ei ole valittavissa, koska on jo valittu
+    * Huomaa, että `VA-265 Demotili 1` löytyy listasta, mutta ei ole valittavissa, koska on jo valittu
     * Lisää `VA-265 Demotili 2` ja sille koulutusaste Perusopetus
