@@ -29,3 +29,6 @@ TA-tilien käyttö
   * Lisää uusi talousarviotili plussasta
     * Huomaa, että `VA-265 Demotili 1` löytyy listasta, mutta ei ole valittavissa, koska on jo valittu
     * Lisää `VA-265 Demotili 2` ja sille koulutusaste Perusopetus
+* Julkaise avustushaku
+* Hyppää hakemusten arviointiin: https://testi.virkailija.valtionavustukset.oph.fi/avustushaku/557/hakemus/1444/arviointi/
+  * Huomaa, että TA-tili valikossa on valittavissa aiemmin lisätyt TA-tili/koulutusaste parit
