@@ -16,7 +16,6 @@ TA-tilin muokkaus
 
 Wanhat TA-tilit on migroitu TA-tileiksi koodienhallintaan
 * Mene sivulle: https://testi.virkailija.valtionavustukset.oph.fi/admin-ui/va-code-values/ta-tilit
-  * Totea, että vanhoja TA-tilejä on populoitunut listaukseen.
   * Kaikki listan lopussa, joilta puuttuu nimi ja vuosiluku on migratoituja.
   * Näitä TA-tilejä ei voi muokata.
 
