@@ -41,16 +41,17 @@
 * Mene sivulle: https://testi.virkailija.valtionavustukset.oph.fi/
 * Syötä hakuajan viimeinen päivä menneisyyteen
 * Klikkaa hakemusten arviointi
-* Ukota molemmille hakemuksille käyttäjä "_valtionavustus"
-* Syötä Akaan kaupungin hakemukselle koodi "kanankasvatuksen tuki", valitse TA-tili 6.6.6.6 ja hyväksy summalla 1€
-* Syötä Huittisten kaupungin hakemukselle koodi "kukonkasvatuksen tuki", valitse TA-tili 6.6.6.6 ja hyväksy summalla 1€
-* 5) Maksatus
+* Ukota hakemukselle käyttäjä "_valtionavustus"
+* Klikkaa Hakemuksen tila -> Hyväksytty
+* Syötä "Hyväksytty (summa)"-kenttään 1
+
+## Päätöksen lähetys
 * Mene sivulle: https://testi.virkailija.valtionavustukset.oph.fi/
 * Klikkaa "hakujen hallinta"
 * Klikkaa "ratkaistu"
-* Klikkaa "päätös" → "lähetä 2 päätöstä"
+* Klikkaa "päätös" → "lähetä 1 päätöstä"
 
 ## Toiminnallisuuden toteaminen
-* Avaa sähköpostisi ja totea, että 
-  * olet saanut päätössähköpostin osoitteeseen sun.nimi+eka-nimi-listassa@reaktor.com
-  * olet saanut päätössähköpostin osoitteeseen sun.nimi+toinen-nimi-listassa@reaktor.com
+* Avaa sähköpostisi ja totea, että sähköposti on lähetetty osoitteisiin
+  * sun.nimi+eka-nimi-listassa@reaktor.com
+  * sun.nimi+toinen-nimi-listassa@reaktor.com
