@@ -52,6 +52,7 @@
 * Klikkaa "päätös" → "lähetä 1 päätöstä"
 
 ## Toiminnallisuuden toteaminen
+* Totea, että päätösten lähettämisen jälkeen lähetä-napin alla olevaan taulukkoon on ilmestynyt antamasi sähköpostit
 * Avaa sähköpostisi ja totea, että sähköposti on lähetetty osoitteisiin
   * sun.nimi+eka-nimi-listassa@reaktor.com
   * sun.nimi+toinen-nimi-listassa@reaktor.com
