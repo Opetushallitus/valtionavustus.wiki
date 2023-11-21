@@ -1,3 +1,23 @@
+# VA-359-2 VA-359-3
+* Mene https://virkailija.valtionavustukset.oph.fi/admin 
+* Huomaa että sivu uudelleen ohjaa https://virkailija.valtionavustukset.oph.fi/admin/haku-editor/
+* Mene https://virkailija.valtionavustukset.oph.fi/admin/
+* Huomaa että tämäkin toimii
+* Huomaa myös sivulla oleva ohjeistus valita avustushaku yllä olevasta listasta
+* Totea että avustushakua ei tarvitse enää olla valittuna, että sivusto toimisi
+
+* Mene https://testi.virkailija.valtionavustukset.oph.fi/
+* Huomaa että sivu uudelleen ohjaa https://testi.virkailija.valtionavustukset.oph.fi/avustushaku/
+* Huomaa että avustushakua ei ole valittu ja alasveto valikko ohjeistaa valitsemaan avustushaun
+* Mene https://testi.virkailija.valtionavustukset.oph.fi/avustushaku/ ja totea sama
+
+* Avaa dev toolsit selaimessa ja laita slow 3g tai vastaava throttlaus päälle
+* Mene https://testi.virkailija.valtionavustukset.oph.fi/admin
+* Huomaa että sivulle ilmestyy "Ladataan tietoja..." indikaattori
+* Totea että tämä sivu näytetään vain jos sivun latauksessa kestää "pitkään" (yli 300ms) kunnes tarvittavat tiedot on ladattu
+* Totea että tämä ominaisuus on hakujen hallinta, hakemusten arviointi, koodienhallinta ja haku sivuilla
+
+
 # VA-296-2
 
 ## Avustushaun valmistelu
