@@ -5,12 +5,12 @@
 * Huomaa että tämäkin toimii
 * Huomaa myös sivulla oleva ohjeistus valita avustushaku yllä olevasta listasta
 * Totea että avustushakua ei tarvitse enää olla valittuna, että sivusto toimisi
-
+#
 * Mene https://testi.virkailija.valtionavustukset.oph.fi/
 * Huomaa että sivu uudelleen ohjaa https://testi.virkailija.valtionavustukset.oph.fi/avustushaku/
 * Huomaa että avustushakua ei ole valittu ja alasveto valikko ohjeistaa valitsemaan avustushaun
 * Mene https://testi.virkailija.valtionavustukset.oph.fi/avustushaku/ ja totea sama
-
+#
 * Avaa dev toolsit selaimessa ja laita slow 3g tai vastaava throttlaus päälle
 * Mene https://testi.virkailija.valtionavustukset.oph.fi/admin
 * Huomaa että sivulle ilmestyy "Ladataan tietoja..." indikaattori
