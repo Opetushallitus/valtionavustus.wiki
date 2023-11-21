@@ -1,7 +1,7 @@
 # VA-359-2 VA-359-3
-* Mene https://virkailija.valtionavustukset.oph.fi/admin 
-* Huomaa että sivu uudelleen ohjaa https://virkailija.valtionavustukset.oph.fi/admin/haku-editor/
-* Mene https://virkailija.valtionavustukset.oph.fi/admin/
+* Mene https://testi.virkailija.valtionavustukset.oph.fi/admin 
+* Huomaa että sivu uudelleen ohjaa https://testi.virkailija.valtionavustukset.oph.fi/admin/haku-editor/
+* Mene https://testi.virkailija.valtionavustukset.oph.fi/admin/
 * Huomaa että tämäkin toimii
 * Huomaa myös sivulla oleva ohjeistus valita avustushaku yllä olevasta listasta
 * Totea että avustushakua ei tarvitse enää olla valittuna, että sivusto toimisi
