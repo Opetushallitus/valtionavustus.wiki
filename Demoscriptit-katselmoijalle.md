@@ -1,3 +1,5 @@
+# DEMOSKRIPTIT SIIRRETTY EDUUNI wikiin / Confluenceen.
+
 # 
 OPH-706:
 * Piilotettiin "aws-prod" tuotannossa. 
